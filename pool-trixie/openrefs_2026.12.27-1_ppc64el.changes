@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: ppc64el all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ a85a991cd6f2c9eab68e90a4bdd8d1f6b7ba1cfb 117112 librefs-dev_2026.12.27-1_ppc64el.deb
+ b7f3c4f30d7416c008dd88c9aa7c771da3469efc 369168 librefs19-dbgsym_2026.12.27-1_ppc64el.deb
+ af601184c0d3b4cf48b38c0e4e92e8e0616d8364 92056 librefs19_2026.12.27-1_ppc64el.deb
+ e032b78ba45ea540c0fb877acb7585a8c26a4431 7640 openrefs_2026.12.27-1_ppc64el.buildinfo
+ 58d6e1b2ed5f696bc40d00be6259a7067d06df5d 122196 refs-dkms_2026.12.27-1_all.deb
+ 0b42db8647a696e5503345a5684ee8c119df17f3 40832 refs-fuse-dbgsym_2026.12.27-1_ppc64el.deb
+ 7ae12ac77d8fbe02d50c201d0d3f7ae8de157cd0 2708 refs-fuse-default_2026.12.27-1_ppc64el.deb
+ d94ade91cb24ee36bb04ebd981b6740b7c5d9c7e 16308 refs-fuse_2026.12.27-1_ppc64el.deb
+ 5e0901257cd14e80067c2d59c0b3e6ad242280bd 115792 refsprogs-dbgsym_2026.12.27-1_ppc64el.deb
+ 371aab770cdc97242af9504eb6220eb4d43a9564 98620 refsprogs-udeb_2026.12.27-1_ppc64el.udeb
+ 847dd889451e443c27b7e6902c85ce70b992456f 35212 refsprogs_2026.12.27-1_ppc64el.deb
+Checksums-Sha256:
+ 39e429ca40568a069de269bfc4647bd52c2d84933fc9addbd37b51f3c4c74caa 117112 librefs-dev_2026.12.27-1_ppc64el.deb
+ 0bc276bca5c327636ec844787c4862b2070f35ab35c712d6c69123e67c0f1f91 369168 librefs19-dbgsym_2026.12.27-1_ppc64el.deb
+ 97e7c3e6ce73783eda3c4051ccd04c0ad4f479a89662bca4d4667a015d45e057 92056 librefs19_2026.12.27-1_ppc64el.deb
+ ee0e35860531b4ce7e95ea88d6f2cdc43439ba4cb54d3b64c7851aae82516591 7640 openrefs_2026.12.27-1_ppc64el.buildinfo
+ 08282afdfc38cd66cbeba862242497a7c8fc4709f784c25fd5e01295a25a70cd 122196 refs-dkms_2026.12.27-1_all.deb
+ dd110336e9de00169bb72627e56eee38efb96db507101b5f988a3e20216e6d80 40832 refs-fuse-dbgsym_2026.12.27-1_ppc64el.deb
+ e707e4a3b3681c19c2f1ece94e1be10c0a867557ffcce6041fc084a3517f450a 2708 refs-fuse-default_2026.12.27-1_ppc64el.deb
+ 4992ac53840af278d91b5478c9c7df86b4b09e1b31ddcc37bf21125291c7ab05 16308 refs-fuse_2026.12.27-1_ppc64el.deb
+ 9d33254aea48a85ece34d21a28b35a188531e0e31c015a52e22510c79c7a470c 115792 refsprogs-dbgsym_2026.12.27-1_ppc64el.deb
+ 401de35a53ceb8f0877d758d677ecdfa134f03c929c37beb42ba2b456c954cc1 98620 refsprogs-udeb_2026.12.27-1_ppc64el.udeb
+ 4bc50f2d0039c25bcbd560f8dbb8c670e2552692ab415ddf5e45950b7e8bb4f4 35212 refsprogs_2026.12.27-1_ppc64el.deb
+Files:
+ 43e2077784ffc8ed4877f47f8647814b 117112 libdevel optional librefs-dev_2026.12.27-1_ppc64el.deb
+ 4141bfc3b56f94896e3e5491139c36c2 369168 debug optional librefs19-dbgsym_2026.12.27-1_ppc64el.deb
+ a27f9b614c0a55b5dd0e6230e75e5529 92056 libs optional librefs19_2026.12.27-1_ppc64el.deb
+ b3aff24f5b34f2cc231e241bbf8f0e5c 7640 otherosfs optional openrefs_2026.12.27-1_ppc64el.buildinfo
+ 50c11925c57b7f60e3c411292fa7b0be 122196 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ e03caf2c7d2b473a0c15734d45f563c3 40832 debug optional refs-fuse-dbgsym_2026.12.27-1_ppc64el.deb
+ cef1641946a411869cf03e9621939d70 2708 otherosfs optional refs-fuse-default_2026.12.27-1_ppc64el.deb
+ ba23f60c9ab1914f45313a12909c90df 16308 otherosfs optional refs-fuse_2026.12.27-1_ppc64el.deb
+ 255b54833102ef2d8d72d3602b99a559 115792 debug optional refsprogs-dbgsym_2026.12.27-1_ppc64el.deb
+ 7a194ce58e0b5ff60cfb110bbbf72805 98620 debian-installer optional refsprogs-udeb_2026.12.27-1_ppc64el.udeb
+ 7105de92879b6f9dde94e83993c37953 35212 otherosfs optional refsprogs_2026.12.27-1_ppc64el.deb

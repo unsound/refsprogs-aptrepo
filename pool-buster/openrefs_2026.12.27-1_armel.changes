@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: armel all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ c3725889a160bb4aed5c14537b93384e9f2725e0 95260 librefs-dev_2026.12.27-1_armel.deb
+ 87c014931a631296a8ab5e1c575b51562668994d 301464 librefs19-dbgsym_2026.12.27-1_armel.deb
+ 07e13a133b536e752bfe652b9d96973fac29f4c8 71616 librefs19_2026.12.27-1_armel.deb
+ 9d6c5da48d5a4f7fab0c0bfa884981d6a7cc20d3 7373 openrefs_2026.12.27-1_armel.buildinfo
+ 0198de2f695be024ca71c5661ebc1c8f40214943 122240 refs-dkms_2026.12.27-1_all.deb
+ ea18a9a9c471831a3313fc810a6bd0034e019d55 39276 refs-fuse-dbgsym_2026.12.27-1_armel.deb
+ fd1c93335ad9b172fcfbd7d0516dc6f1e856c9de 2704 refs-fuse-default_2026.12.27-1_armel.deb
+ 36481d9e4c6291462a31bbcc93fe84c84c3a58bf 14236 refs-fuse_2026.12.27-1_armel.deb
+ 067375058abfde7dc0c5167b73c061e2d073cb07 113088 refsprogs-dbgsym_2026.12.27-1_armel.deb
+ 8c509e27659a62181116a2987afb37b55afb2e4b 76152 refsprogs-udeb_2026.12.27-1_armel.udeb
+ 0837e274f2029ef1ee1d651075465cadd3abb1dd 32228 refsprogs_2026.12.27-1_armel.deb
+Checksums-Sha256:
+ 31f85f2a43470d5e61c29879fd7ac59e9a8ba2d2ddf30c92222dcc06f956bc3e 95260 librefs-dev_2026.12.27-1_armel.deb
+ a2ea97f72decb09721ebcdeead334f7a1a26636f124a332c4498fb22659901c0 301464 librefs19-dbgsym_2026.12.27-1_armel.deb
+ 3c16b23fd131a2658d9b72892c2e2ec0c2791db81123a9cd56038bebf34daee4 71616 librefs19_2026.12.27-1_armel.deb
+ 9b7a80618fc5bd2c016f3da56c63f82b131557841e10ae0652fd34be4962f2f4 7373 openrefs_2026.12.27-1_armel.buildinfo
+ f2342b694b9d2addda54c5f4757a54ba601e56b468806e9aa6db8825c93bea6b 122240 refs-dkms_2026.12.27-1_all.deb
+ a8f4c7273236a37962c226eb17e3994a3069c5d865676abf9b9af04aacf764e6 39276 refs-fuse-dbgsym_2026.12.27-1_armel.deb
+ 2f4335775694a8cbcb31feee5ca4c6036618f6ea1238663332121c129aa23079 2704 refs-fuse-default_2026.12.27-1_armel.deb
+ c9c17f34662b15f586d5d34c44af1ddb005f1940d5ba06827b24edf3fb2da081 14236 refs-fuse_2026.12.27-1_armel.deb
+ 762c368dc9eef8eb7fef5744e391bef2acdb5fe2f0d2583d8cd5d6c661fe9f44 113088 refsprogs-dbgsym_2026.12.27-1_armel.deb
+ 59bafdca25558b967025368ca52fd09e87a0eec9641c61492d60018dd13d4ce9 76152 refsprogs-udeb_2026.12.27-1_armel.udeb
+ 887016ac2139c233298ed85653f3b3713eedbc5f81523d5f2ad9bd522ca1b598 32228 refsprogs_2026.12.27-1_armel.deb
+Files:
+ c17dc45ef3f2523f38bbd0f84e41e5ad 95260 libdevel optional librefs-dev_2026.12.27-1_armel.deb
+ ff9ce1a5bca58c10493d00074d8987d5 301464 debug optional librefs19-dbgsym_2026.12.27-1_armel.deb
+ 379d01beb83a5bc5bea26b7654239b2c 71616 libs optional librefs19_2026.12.27-1_armel.deb
+ 1072efbfd971f1ce8bbc3884a10c3665 7373 otherosfs optional openrefs_2026.12.27-1_armel.buildinfo
+ 6127fc221cb76f2e60946e3a1e51285b 122240 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ c51a298b993ebb427a789b569fb791a8 39276 debug optional refs-fuse-dbgsym_2026.12.27-1_armel.deb
+ 1a42b61853bf7beb10f8c89138c79f5f 2704 otherosfs optional refs-fuse-default_2026.12.27-1_armel.deb
+ 8e3bb7d6b5613f824525de5994bb9168 14236 otherosfs optional refs-fuse_2026.12.27-1_armel.deb
+ 6d7cb7c5f5b6812e5e8526e97aac6ec1 113088 debug optional refsprogs-dbgsym_2026.12.27-1_armel.deb
+ 3f378914324de72c6ddd6863b4640539 76152 debian-installer optional refsprogs-udeb_2026.12.27-1_armel.udeb
+ c03e470fe0766ac78c6d67ae0417d067 32228 otherosfs optional refsprogs_2026.12.27-1_armel.deb

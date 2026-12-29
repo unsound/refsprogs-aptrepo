@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: hurd-i386 all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ e36497cf11a1ad60901e608cc08a0c6c7c511b01 130988 librefs-dev_2026.12.27-1_hurd-i386.deb
+ 8830ece4ac050971a32cfc6cd80e899aea0e0a49 374252 librefs19-dbgsym_2026.12.27-1_hurd-i386.deb
+ c67b11c14738d54f13aa6e9ffb344164185225d2 109320 librefs19_2026.12.27-1_hurd-i386.deb
+ 059292eacde780e672efe09e2a36b9df1ad7eebf 7925 openrefs_2026.12.27-1_hurd-i386.buildinfo
+ a5024058f4342a2148a0b7504e453bb45a9ac01b 122188 refs-dkms_2026.12.27-1_all.deb
+ a426b8a0cff5dba05483280aad1dff6760b99691 21408 refs-fuse-dbgsym_2026.12.27-1_hurd-i386.deb
+ e6c5f83fc1426d83ba6546b3576b687ee1f9dbd7 2704 refs-fuse-default_2026.12.27-1_hurd-i386.deb
+ 5230ddcc2d883ac97af2db93ad75530a2c926a72 13368 refs-fuse_2026.12.27-1_hurd-i386.deb
+ cbc65638351ed9a6d6bcb9f32db24a91dd594286 117212 refsprogs-dbgsym_2026.12.27-1_hurd-i386.deb
+ 0213aa81fd63f049032aee13bbf2524960efbf62 113064 refsprogs-udeb_2026.12.27-1_hurd-i386.udeb
+ 87cb90735101582ffb993b809fa478d55eb8dbe7 36148 refsprogs_2026.12.27-1_hurd-i386.deb
+Checksums-Sha256:
+ 22e90bafae697bb77ee0ddc477fef5975eeaf3caee390b8c771193a5ab628ed5 130988 librefs-dev_2026.12.27-1_hurd-i386.deb
+ 6c4f9ee2b901c33f7b880fdf543161e3a412ea77918fbe8e2e946653b92f78a5 374252 librefs19-dbgsym_2026.12.27-1_hurd-i386.deb
+ b79dcfb7aec759bf83a432c8fb86bfa438c57d5e7bde761c94cba865991a2b34 109320 librefs19_2026.12.27-1_hurd-i386.deb
+ 3ede83c4ded76405177a168c4561d7c7c823fbe8688da60634e304dbb0f43c2a 7925 openrefs_2026.12.27-1_hurd-i386.buildinfo
+ 3e773a5f8e28e6745d329b9253b2baeeaa3e1136aae8b6e227640294e7ce8ac0 122188 refs-dkms_2026.12.27-1_all.deb
+ 08a5b067d2f08fa8d89633a33945aac1ec720341f2b6adf0ffeb60190bf38c00 21408 refs-fuse-dbgsym_2026.12.27-1_hurd-i386.deb
+ 84cd5e15d378dc148b14df2573c8248b930ea97aa65eae2d8b102860745a5d31 2704 refs-fuse-default_2026.12.27-1_hurd-i386.deb
+ d89c232f05aa20f70a1f4f5aab7fda48008f5322d0c86f02b7c212e96999208d 13368 refs-fuse_2026.12.27-1_hurd-i386.deb
+ ae535e85d6b958dca2890fe7e575a5dba084f60b5db7a045755c9682f59f1d46 117212 refsprogs-dbgsym_2026.12.27-1_hurd-i386.deb
+ 4d1748f987213ad1cdbc6b0d312b54c4434664e9129209fd21f5eb76065442a0 113064 refsprogs-udeb_2026.12.27-1_hurd-i386.udeb
+ c5dc28afcf50ffcad888f127026466a1bf9dfc17a6a8219f8a6cb23799c5a799 36148 refsprogs_2026.12.27-1_hurd-i386.deb
+Files:
+ 1488aaae1dede59313873121102eb8d5 130988 libdevel optional librefs-dev_2026.12.27-1_hurd-i386.deb
+ caa1e7f22d9d83dcf2c60bec3c5d9d48 374252 debug optional librefs19-dbgsym_2026.12.27-1_hurd-i386.deb
+ beeb7ede2f62a033fd1f83937e718dfa 109320 libs optional librefs19_2026.12.27-1_hurd-i386.deb
+ 6032cce227df744bf9b5ab7243d11768 7925 otherosfs optional openrefs_2026.12.27-1_hurd-i386.buildinfo
+ 55d3757fb898d60d57712c4e09dfe829 122188 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ c839ca6b9fb4b345dab7653ab12803e0 21408 debug optional refs-fuse-dbgsym_2026.12.27-1_hurd-i386.deb
+ ad41dec1744a0bc13ba2a1296c1819a4 2704 otherosfs optional refs-fuse-default_2026.12.27-1_hurd-i386.deb
+ 4288a86e588c467f687b31082eeae59f 13368 otherosfs optional refs-fuse_2026.12.27-1_hurd-i386.deb
+ 0d4c632c04cc1312489019d33d2ad7c6 117212 debug optional refsprogs-dbgsym_2026.12.27-1_hurd-i386.deb
+ 53bd6c97bee58394475ad0af8229a8fa 113064 debian-installer optional refsprogs-udeb_2026.12.27-1_hurd-i386.udeb
+ 5aabd99ae8a52a93aeba2847c8845726 36148 otherosfs optional refsprogs_2026.12.27-1_hurd-i386.deb

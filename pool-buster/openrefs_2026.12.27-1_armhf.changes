@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: armhf all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ a207a3e4a9597a1824c2069d85854e3443f9dfca 93568 librefs-dev_2026.12.27-1_armhf.deb
+ 6520a2317b004e3378f0c141e9863b134e7c92c2 307772 librefs19-dbgsym_2026.12.27-1_armhf.deb
+ e95777e94731cde525252433b707ec555a3b4f63 69976 librefs19_2026.12.27-1_armhf.deb
+ 58bb9f9e4ec50f3a1f9451e74850e63796a50604 7373 openrefs_2026.12.27-1_armhf.buildinfo
+ 0198de2f695be024ca71c5661ebc1c8f40214943 122240 refs-dkms_2026.12.27-1_all.deb
+ 4e710f0a074fbb4ca686049503699eae03196b57 39920 refs-fuse-dbgsym_2026.12.27-1_armhf.deb
+ c6de33799e4502aa8f2e62fa06aaa706de1d3609 2704 refs-fuse-default_2026.12.27-1_armhf.deb
+ 3327a73d473ce3516fded2785e627f9f1998afdf 14104 refs-fuse_2026.12.27-1_armhf.deb
+ 99ed9bc38817ac43a04b97f102a722a18c66da4c 114756 refsprogs-dbgsym_2026.12.27-1_armhf.deb
+ c3e77366a84b0e9d983a3352a699e7662c08ab4f 74788 refsprogs-udeb_2026.12.27-1_armhf.udeb
+ 04234d49af05f2bc122c3cefe92a6ac78d58c383 32264 refsprogs_2026.12.27-1_armhf.deb
+Checksums-Sha256:
+ 4ee11d44e6aaf6b8831471942a2ab18282569cc31c334973499645e9abc5f02a 93568 librefs-dev_2026.12.27-1_armhf.deb
+ b0f8f1692488754cedb0d919c75321dec18254856d0ffea0601643662137eeab 307772 librefs19-dbgsym_2026.12.27-1_armhf.deb
+ 8f8f55a6c546d9a7235f550ca0481a38418f6e02ba5fc8077de5d2a49364a334 69976 librefs19_2026.12.27-1_armhf.deb
+ 97377b76cce5e9cc0fa305d49880c59b7e5f6177d9369fb2e4e3a75893799015 7373 openrefs_2026.12.27-1_armhf.buildinfo
+ f2342b694b9d2addda54c5f4757a54ba601e56b468806e9aa6db8825c93bea6b 122240 refs-dkms_2026.12.27-1_all.deb
+ 22352957c1f191197e12c8a9f21f56864d8060334b1e289acf4062fe87d3fa19 39920 refs-fuse-dbgsym_2026.12.27-1_armhf.deb
+ f3ca0aaaea0f857785c9a33610d0e6c73fcbb8b92c8823d3e36055dda78a9be8 2704 refs-fuse-default_2026.12.27-1_armhf.deb
+ 0a1b97d3cdca4b26c661c493321215aaeb35929d62ee751ad9b16347250282f6 14104 refs-fuse_2026.12.27-1_armhf.deb
+ f25704dfa1b88579d40ba67a4a27591a34af721db289f1dd4fe6d3fd2ab99972 114756 refsprogs-dbgsym_2026.12.27-1_armhf.deb
+ ae917a2f12b2c4cdabba9d58a31613365cac9540f0383e8b938188873658b1b1 74788 refsprogs-udeb_2026.12.27-1_armhf.udeb
+ 050b9a4f4ad2ef90f715d120e95d2f283e67f3badba04026773f3e74a9fe1281 32264 refsprogs_2026.12.27-1_armhf.deb
+Files:
+ 1003fb7428f121a506c6f2cb8bb76d0d 93568 libdevel optional librefs-dev_2026.12.27-1_armhf.deb
+ 07e1ff41115253b1ae0c7d173f9da293 307772 debug optional librefs19-dbgsym_2026.12.27-1_armhf.deb
+ 92c7b22c108db00b75d2d90b928f2a34 69976 libs optional librefs19_2026.12.27-1_armhf.deb
+ caeaa3a8e357a23165df08e2f1630b7f 7373 otherosfs optional openrefs_2026.12.27-1_armhf.buildinfo
+ 6127fc221cb76f2e60946e3a1e51285b 122240 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ 49ae179b6eddbb965a34635567eba81d 39920 debug optional refs-fuse-dbgsym_2026.12.27-1_armhf.deb
+ 05e65d82870e6b64ceddf11cb4962ea1 2704 otherosfs optional refs-fuse-default_2026.12.27-1_armhf.deb
+ 6960b91224681b5d1576b8ff1d964a60 14104 otherosfs optional refs-fuse_2026.12.27-1_armhf.deb
+ 3064219eb2f5bef75e2496922d87f982 114756 debug optional refsprogs-dbgsym_2026.12.27-1_armhf.deb
+ cd07f6c2cd1f700a581004e79be34f7e 74788 debian-installer optional refsprogs-udeb_2026.12.27-1_armhf.udeb
+ 923420782ad7cfeb7618b3376e98845a 32264 otherosfs optional refsprogs_2026.12.27-1_armhf.deb

@@ -1,62 +1,62 @@
 Package: librefs-dev
 Architecture: s390x
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Priority: optional
 Section: libdevel
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
-Installed-Size: 438
-Depends: librefs18 (= 2026.10.23-1)
-Filename: pool-trixie/librefs-dev_2026.10.23-1_s390x.deb
-Size: 108788
-MD5sum: f1a1ef61c354ce5ffc089ee2963fad91
-SHA1: 26b709afd515d2f357f7dff6fbfb949e49671f65
-SHA256: a2e7be8349c15d9a09adccc7801caca0e561c5c10dafb4c42d76e7771fdb35c6
-SHA512: e2d03834d0bd97db427d5486d1b98746df8b098b5a1fe7d27b217490b54949b761dd8a464d788b342231cefacf12a0c51ec25fa4a6301b1656bae0992ad09fc9
-Homepage: https://github.com/unsound/refsprogs
+Installed-Size: 443
+Depends: librefs19 (= 2026.12.27-1)
+Filename: pool-trixie/librefs-dev_2026.12.27-1_s390x.deb
+Size: 109192
+MD5sum: a53ea80f6145b963cbf3ae3c6f4ea331
+SHA1: fd10c7499e88ea22a52e0da24ba7ee0684653acb
+SHA256: 5cfeb0a8613c559e7f8c53926f09187e462b8bc69bd55bdca5e265906e193a5c
+SHA512: 803b23e69708db21ffd02f38762b3833ec859a5b22ded4f791ededd22cd4919bb54a98b9933a2af8aabcba5683af7d9f2a87025bd66e4d44fb440a8abc94f7af
+Homepage: https://github.com/unsound/openrefs
 Description: read-only ReFS library (development)
  librefs provides a read-only interface for interacting with the ReFS filesystem
  filesystem used by recent versions of Microsoft Windows.
  .
  This package contains the development files.
 
-Package: librefs18-dbgsym
+Package: librefs19-dbgsym
 Architecture: s390x
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Auto-Built-Package: debug-symbols
 Multi-Arch: same
 Priority: optional
 Section: debug
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
-Installed-Size: 342
-Depends: librefs18 (= 2026.10.23-1)
-Filename: pool-trixie/librefs18-dbgsym_2026.10.23-1_s390x.deb
-Size: 328860
-MD5sum: 791bc30af59dc9403eb290bd90c7661b
-SHA1: 78694a3101dd8efc74eaf43a08090da6e2fabddc
-SHA256: c650e55a7a93dfc72972c96f3ed8d309ff87d43ba2fe0958467185c8202b6f0c
-SHA512: 669e4ba210f26e9da34be8c41a100bea5090a5df74b1e3e7f97188446bd4f78da9a7fc7c1327d2ecaf336abae97d751cedf0f85191314d17cd6119f31e1d2249
-Description: debug symbols for librefs18
-Build-Ids: a9c68944ea01a3ba51549a1f32b38bdb94df61a4
+Installed-Size: 343
+Depends: librefs19 (= 2026.12.27-1)
+Filename: pool-trixie/librefs19-dbgsym_2026.12.27-1_s390x.deb
+Size: 329920
+MD5sum: 799686b8f47c3f89cf41783c6355a666
+SHA1: 2a80809ab017413a4ff7ca824fa7aac434f5794f
+SHA256: 64830f456a033ecceb8ee9f2409cc2b1eef296bf2763a49a0a44375044685fd7
+SHA512: a5423050bacece30ecaceb1b84fb3d2061fe3e794a8ae020bb7c99f670cea87e999cafee0afc5849a82923ef9a4058d0ea7715fea407f7f67ba4e74d4a6d54b1
+Description: debug symbols for librefs19
+Build-Ids: 4720e83e7d90eff56398a748cf762b9110c9d322
 
-Package: librefs18
+Package: librefs19
 Architecture: s390x
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 229
 Depends: libc6 (>= 2.34)
-Filename: pool-trixie/librefs18_2026.10.23-1_s390x.deb
-Size: 86908
-MD5sum: 23f834812a59a3cbf586fe72734ef457
-SHA1: e8b60b9ee70b8fe955382f667294fc469e44d8dd
-SHA256: 8bc4a1db55f0b54fc402dc797f08d991e6c5499ae676aca4099e80a00f219352
-SHA512: 5ab77979796d8738096259273912a9b5f9314561c4b57e308035d38624478b9b6bc9db3ae5e9eee26a78a025605fce9f160676d0710276ef0b60f653f0aae3d6
-Homepage: https://github.com/unsound/refsprogs
+Filename: pool-trixie/librefs19_2026.12.27-1_s390x.deb
+Size: 87176
+MD5sum: 892d16e09d7c38d18498d7baf4531179
+SHA1: 6f2dd398a9ebe3c46ff2401d3a8d74014c8f3370
+SHA256: a5b2a169ac2e46c59b2e794b8791671f5f25eb5c16d9c5c6e0adb9342d3688f6
+SHA512: ea497e5227ede9665a948f56d4a98f299f1580fb4d3288c602b40acde29660733adebd2304ccc2ad76ea8e0f673c93efbb93f4648a27258d3f7ed61eec83e356
+Homepage: https://github.com/unsound/openrefs
 Description: read-only ReFS library
  librefs provides a read-only interface for interacting with the ReFS filesystem
  filesystem used by recent versions of Microsoft Windows.
@@ -65,22 +65,22 @@ Description: read-only ReFS library
 
 Package: refs-dkms
 Architecture: all
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Priority: optional
 Section: otherosfs
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
-Installed-Size: 995
+Installed-Size: 1006
 Provides: refs-modules
 Depends: dkms (>> 2.1.1.2-5), file, libc6-dev | libc-dev
-Recommends: refsprogs (>= 2026.10.23-1)
-Filename: pool-trixie/refs-dkms_2026.10.23-1_all.deb
-Size: 121500
-MD5sum: aa79717d7ff084ee35ca6e8b4a7160cc
-SHA1: 4b97cd9522170ecdb6be32bdb97874dc3d8ea42b
-SHA256: 44647fbdd35ce5c422ef10243d644cb99be1e0eda4f1d4b4ede08fb4f98e9aa2
-SHA512: 3dfddbeebb6c08425fb0c263ceda837e778ca545ac68a36e54e60e55b4a5d38f919d280d2d98d6d13c97dff0f6ee1ae15b178d1250e2783249e92eae2af9f93e
-Homepage: https://github.com/unsound/refsprogs
+Recommends: refsprogs (>= 2026.12.27-1)
+Filename: pool-trixie/refs-dkms_2026.12.27-1_all.deb
+Size: 122200
+MD5sum: 4ce6c5bd8035270a09e49506bc71b104
+SHA1: 9bdfbd903f31ef5d6a200e0b026f0b5da7adc461
+SHA256: 589a776c35894dbe25ec7a232f9d0fccb1ba5561ac01acb5309bc2831c74a749
+SHA512: a86c6024cda954cd99ccbaa6eb8a18e237b4e870b0737021e9847d51ebda9779e447146f949794f574e557fd21c0a57778b9e00acf457e4d3ced157a41fca542
+Homepage: https://github.com/unsound/openrefs
 Description: ReFS filesystem kernel modules for Linux
  refs-dkms uses DKMS to dynamically build a Linux kernel module to provide
  native read-only support for the ReFS filesystem used by recent versions of
@@ -88,99 +88,100 @@ Description: ReFS filesystem kernel modules for Linux
 
 Package: refs-fuse-dbgsym
 Architecture: s390x
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 77
-Depends: refs-fuse (= 2026.10.23-1)
-Filename: pool-trixie/refs-fuse-dbgsym_2026.10.23-1_s390x.deb
-Size: 39756
-MD5sum: 23885fb7494c707ffc72cd2a6c8e5e0f
-SHA1: 7e61e7302f24fff7c199216156cc9054b6cefd07
-SHA256: 527853aa1b36ce76cf02616740cef78ee4627decd9d69cee734bb3bee7c4ddca
-SHA512: 5ed6377902de748d8f0f80883716cce29f14367fee905167744408f6d9022d3c2b98843564ed5e425e8b3d918ea144d4f91c353e1ad1a5f05838fcb187796521
+Depends: refs-fuse (= 2026.12.27-1)
+Filename: pool-trixie/refs-fuse-dbgsym_2026.12.27-1_s390x.deb
+Size: 40024
+MD5sum: 2a3668378474019e974d82523e47bef2
+SHA1: ebcec61d1a0170a8ca1899403aba8f6b6d52b9c3
+SHA256: b06588ca2597c43dfe816972de892ba41ef46381017b9a0002e0ef02f349b9be
+SHA512: 502a6493631b36ce60d4146ffed0c1a2b6be201f29305d2a80813f92fc4288e53e0c4f208446d1dcf55236b9872950ca8705c4b0cb016c9f9786b933079f7068
 Description: debug symbols for refs-fuse
-Build-Ids: 4e4da67394749a791129a23e7e337e61c3eca9a3
+Build-Ids: cc00cdba2e2d52ff566f590f4f89b0679bade96f
 
 Package: refs-fuse-default
 Architecture: s390x
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Priority: optional
 Section: otherosfs
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 15
-Depends: refs-fuse (= 2026.10.23-1)
-Filename: pool-trixie/refs-fuse-default_2026.10.23-1_s390x.deb
-Size: 2684
-MD5sum: 591f3b798bd856ce98053650f5f94877
-SHA1: bece470b3ee5a674e0fc292506c79e1a8cfe3672
-SHA256: 340b512ec5fa44d66408d6c196bfc60ec30b2386b258c37926f097623baed359
-SHA512: 3350ecf7148dae30031462b119a929748e52966a78e86bd3bffe41107e3005709d9318219bfc53c14957d24c0c04f1d1ebd662b20cb97c9b80aa3ae4d73f7017
-Homepage: https://github.com/unsound/refsprogs
+Depends: refs-fuse (= 2026.12.27-1)
+Filename: pool-trixie/refs-fuse-default_2026.12.27-1_s390x.deb
+Size: 2704
+MD5sum: d58ab56d38b3a886b57d80de39201d2e
+SHA1: 4374fa2386fb31c9631b976041beb549df0674d3
+SHA256: 1c9d9938321b21bf8764ec891c8deb423ba7f18a2c2a9f828c126700d0ec6617
+SHA512: d57b47f3fc41087a82330c5a8c197494ccb4f9abf540fdeb4b8d724d206d4d7789288dcb9ae039b40ca937f08e6a092bd897d72af8741ee278582f51eea51c98
+Homepage: https://github.com/unsound/openrefs
 Description: Read-only ReFS FUSE driver (default handler for refs volumes),
  This package installs symlinks to make refs-fuse the default handler for refs
  volumes.
 
 Package: refs-fuse
 Architecture: s390x
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Priority: optional
 Section: otherosfs
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 58
-Depends: libc6 (>= 2.34), libfuse3-4 (>= 3.17.2), librefs18 (= 2026.10.23-1), fuse3
-Filename: pool-trixie/refs-fuse_2026.10.23-1_s390x.deb
-Size: 15176
-MD5sum: 56000514745b64e3e508c3343b67bc1a
-SHA1: 0643d52fca945df195986d734f005b913b615b9e
-SHA256: bc628e18376e3852f67b47853a5c1a0ff1d8540a824935b26b1e21518145e182
-SHA512: 22ba9f09370391a89e8b5cde19a5e660e95841481b872dfb954b8cbe881d95d5ca2a62b34b7392544ea8aa2b08fe3a6fe6ff09b07913e288fa49e5d5e5117338
-Homepage: https://github.com/unsound/refsprogs
+Depends: libc6 (>= 2.34), libfuse3-4 (>= 3.17.2), librefs19 (= 2026.12.27-1), fuse3
+Filename: pool-trixie/refs-fuse_2026.12.27-1_s390x.deb
+Size: 15180
+MD5sum: ba8460ba0267ffe60312daccecfd993e
+SHA1: b047519a57f01293f6b1ffb638430131a0f7bd9b
+SHA256: a2a296d7a20fb18fdb37bdbe885d4a3454b5b43060049b14fde622969332e2d9
+SHA512: 966d359cbeb06ede8453b98f30e3b6f3a31ca5ac1cd8125f46336dd2244a216f8392557cb200a1eed9d78ee6d290c819d87c936e7fabe3e0018bca23e9bf0f11
+Homepage: https://github.com/unsound/openrefs
 Description: Read-only ReFS FUSE driver,
  refs-fuse uses FUSE (Filesystem in Userspace) to provide support for the ReFS
  filesystem used by recent versions of Microsoft Windows.
 
 Package: refsprogs-dbgsym
 Architecture: s390x
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 227
-Depends: refsprogs (= 2026.10.23-1)
-Filename: pool-trixie/refsprogs-dbgsym_2026.10.23-1_s390x.deb
-Size: 112836
-MD5sum: 7b98ed9069de25bbbe43cd4e8be2f8dd
-SHA1: baa59f1719dda718127a023ae07b2cdb427405d6
-SHA256: c6119ab031b2bd0710b14b58acc52754bef50a1df9a03076ce95d6bed277ae9f
-SHA512: 1365e1b309fb20be56fe5bf76412909fd45a5468d46bc8b2478584dfb969f1b31e746911fef0a2f4e80deea7b1631ff8900408851a81ce01e9a30d5801657168
+Depends: refsprogs (= 2026.12.27-1)
+Filename: pool-trixie/refsprogs-dbgsym_2026.12.27-1_s390x.deb
+Size: 113032
+MD5sum: 9d2b9542d3f3c7986de9f93e71ebfdb1
+SHA1: d81647c61373885685308f17d59b6d34edec20e9
+SHA256: 57aefc0118bb8ac27091ed7ad57ec16ce28e6a93ba98a619880734f6d1ad40f8
+SHA512: dfedc4d9144603c9fb83f3b8492ff65d0884bc70a4ad0d73af5945606a86f88320b6dccc59b6013c864c38701678e26f414bd633dbc0ffb9250c428dabbf24bc
 Description: debug symbols for refsprogs
-Build-Ids: 5216ea1f37c41a317630c358e52ca7a67e328bb0 74f9bb145a9910f10b0f9dc2bf066ce8a234639d 7ad128c2d125fa386ba165954992138c3875f62c 88e2c364f55b3eaac88a01cab3b8b7e563097a70 90b1d269cafcf34ada97a3be97d008f1c28f20d7 e8bce87f4510418a367b90e03408e976a634904c
+Build-Ids: 5e78de091be33bcbf687d26aac99d30045e8b84e 8c598c6cee569359cdded032038f2f574fd472a2 9629cfec9896d4e763da46ec7bff3e049da634fe 99b35511fb1a28cc6443a3529eae28d38df4bb9c 9fe7b23ce01673eaa117b2b7b98d4601cac9483e ae369ab69d5d164c4fe3a5aaded020ffffd0f64f
 
 Package: refsprogs
 Architecture: s390x
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Priority: optional
 Section: otherosfs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 125
-Depends: libc6 (>= 2.38), librefs18 (= 2026.10.23-1)
-Filename: pool-trixie/refsprogs_2026.10.23-1_s390x.deb
-Size: 32616
-MD5sum: dc9bab4d7a0b017ba68b35c59d2c527d
-SHA1: 960a7cc06595c462fc0d51a0e0adfaeb8ab15f75
-SHA256: d92721f8767e694f8eb16fa4bcced6f8f58462affe681454523cb0926591cc70
-SHA512: 640165626023d5fb0f979d393d70565df69fd04311454e68b4ae57595d1bab7b4c2542f009e92ba021bbc0363bc2659c4f099ddebefedbfd12769d88d03783c5
-Homepage: https://github.com/unsound/refsprogs
+Depends: libc6 (>= 2.38), librefs19 (= 2026.12.27-1)
+Filename: pool-trixie/refsprogs_2026.12.27-1_s390x.deb
+Size: 32672
+MD5sum: 0f4bf273c6871d296cdc406be2280363
+SHA1: cf74449b74b371e762c28b98239907a97ef3e0e5
+SHA256: c15c997a7d9339239cff741a3357b954464a3524e347f4238f7fa1ee10481d9d
+SHA512: e1ee1352efdc8b7ce898f11614a37cf06a5474d98d76f35fd9384a4e55d1f894fba8ef619cfd13d7fed1c1c8fd610c7102c650d0bf2e98f14581dd4221acc40c
+Homepage: https://github.com/unsound/openrefs
 Description: Read-only ReFS progs,
- refsprogs includes 'refls', 'refcat', useful for listing and retrieving data
+ refsprogs includes 'refsls', 'refscat', useful for listing and retrieving data
  from ReFS volumes, 'refsimage' for capturing an image of the ReFS filesystem
  and 'redb' / 'refsinfo' which allows access to the metadata of the filesystem
  for debugging and development.

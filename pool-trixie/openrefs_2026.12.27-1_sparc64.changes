@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: sparc64 all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ f609cdebc633e9f3e9798ecc4281bb1f5ed76de9 112060 librefs-dev_2026.12.27-1_sparc64.deb
+ 8d4078eca0077a0d43bed9e09956d8a2e9fc57da 340340 librefs19-dbgsym_2026.12.27-1_sparc64.deb
+ 2170e0637549a6f016778af0c28c44eccff386b7 85856 librefs19_2026.12.27-1_sparc64.deb
+ bbaed0265b98a6526d29386c3ff88b1323a4fad6 7588 openrefs_2026.12.27-1_sparc64.buildinfo
+ 9bdfbd903f31ef5d6a200e0b026f0b5da7adc461 122200 refs-dkms_2026.12.27-1_all.deb
+ ab9169e3b7166dbffc6186b4630d839a87269b2b 38324 refs-fuse-dbgsym_2026.12.27-1_sparc64.deb
+ 9535dc3f09a24deb4de65a3c0048f2b8563efdc1 2708 refs-fuse-default_2026.12.27-1_sparc64.deb
+ d6b420c44eeb1f25303b110c1b8a7d50d63820ed 13960 refs-fuse_2026.12.27-1_sparc64.deb
+ 87483d18ebab12cefe1df76732e61c282b9aa3c3 112456 refsprogs-dbgsym_2026.12.27-1_sparc64.deb
+ 4e520c9b584af2b15f91d68072760f4c0aa2c5fe 90452 refsprogs-udeb_2026.12.27-1_sparc64.udeb
+ 3572293b154c71b35b23ffddb8df7f212c665f85 31200 refsprogs_2026.12.27-1_sparc64.deb
+Checksums-Sha256:
+ 18945301a01b191749cff89b2cf1e7cda03e7a129628fcc7dec9a3505cd7b119 112060 librefs-dev_2026.12.27-1_sparc64.deb
+ 60f5b815fad37f0d67b9e7f5049f94230e7abbca86489e3b9c1a1297f48b3554 340340 librefs19-dbgsym_2026.12.27-1_sparc64.deb
+ 4524a81e76f0e0f4321c93506d9f9528353ea3d9ec1a6a0370c02d4489411cd0 85856 librefs19_2026.12.27-1_sparc64.deb
+ d9ff98e38c292c7004842522eaec20c107c22b437d0e5b02ca2d2639e5e69b8c 7588 openrefs_2026.12.27-1_sparc64.buildinfo
+ 589a776c35894dbe25ec7a232f9d0fccb1ba5561ac01acb5309bc2831c74a749 122200 refs-dkms_2026.12.27-1_all.deb
+ c9dbe19a87084cf8a0cca414b7022f4780763c2c606bb3bc45255f13f5b0d945 38324 refs-fuse-dbgsym_2026.12.27-1_sparc64.deb
+ 8a736c71f2b488d9226360ed1b45fe58686efb67a04aa3b1adcbb4b3767e186f 2708 refs-fuse-default_2026.12.27-1_sparc64.deb
+ 482ddebd0c3cceb2d505b6200275dfab67b9020a6261af4038ebc5b841c8e7b2 13960 refs-fuse_2026.12.27-1_sparc64.deb
+ d75ce20223fb6530def8dc3c41d70db9305f60ec3ddf49496745edf542765a10 112456 refsprogs-dbgsym_2026.12.27-1_sparc64.deb
+ d7ea0ad66047da2dd1152647c37ac36f89bfe86246ecab70b22c8e443cd4a33b 90452 refsprogs-udeb_2026.12.27-1_sparc64.udeb
+ 4b06f0d42b2fdcfca47910c577d7e032dfb72ad2086690d6f28e9326b1e2ccfb 31200 refsprogs_2026.12.27-1_sparc64.deb
+Files:
+ dcce9f800ad918e764f3c6d22a8c6f88 112060 libdevel optional librefs-dev_2026.12.27-1_sparc64.deb
+ 359b0b81016667ae0f69077a26841a13 340340 debug optional librefs19-dbgsym_2026.12.27-1_sparc64.deb
+ 5c31c0247d499a3d671d1e935b752470 85856 libs optional librefs19_2026.12.27-1_sparc64.deb
+ 1bb57aa402640e96ef9e5bbbeb54cdad 7588 otherosfs optional openrefs_2026.12.27-1_sparc64.buildinfo
+ 4ce6c5bd8035270a09e49506bc71b104 122200 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ 23743a516d37996d8d5e79fffa768a4a 38324 debug optional refs-fuse-dbgsym_2026.12.27-1_sparc64.deb
+ 156781d5d4b5adf7c4ffd71679a9e2c0 2708 otherosfs optional refs-fuse-default_2026.12.27-1_sparc64.deb
+ eaa6e597e6dabca4f03d5554f653d2c8 13960 otherosfs optional refs-fuse_2026.12.27-1_sparc64.deb
+ 45e1255b360677da19c9f996a33da85c 112456 debug optional refsprogs-dbgsym_2026.12.27-1_sparc64.deb
+ 289277b9e94244276d944238cc442998 90452 debian-installer optional refsprogs-udeb_2026.12.27-1_sparc64.udeb
+ 694337e5590e851c389da3390c73beaa 31200 otherosfs optional refsprogs_2026.12.27-1_sparc64.deb

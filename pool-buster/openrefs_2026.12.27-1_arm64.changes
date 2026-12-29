@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: arm64 all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ df5e9c574a4f7918a450dc96adf27160636ef8b5 93344 librefs-dev_2026.12.27-1_arm64.deb
+ be827747e27b576e6a92582e058122befd4797bb 314328 librefs19-dbgsym_2026.12.27-1_arm64.deb
+ 2d5bf89664c6bc1fd65455cfe21a3f8688e1c3ef 69216 librefs19_2026.12.27-1_arm64.deb
+ f458f76dad80d3a34d1b2f2b35d4e9bd7f1b2af2 7373 openrefs_2026.12.27-1_arm64.buildinfo
+ 0198de2f695be024ca71c5661ebc1c8f40214943 122240 refs-dkms_2026.12.27-1_all.deb
+ 005253974bcf510f9c5ea0d9da1541b9425ac4fc 40868 refs-fuse-dbgsym_2026.12.27-1_arm64.deb
+ 49cc8454aa1fc6bb681093b2a3d05415c0844245 2704 refs-fuse-default_2026.12.27-1_arm64.deb
+ f119ae8fe23048bae6c91359b02a2ab058b84884 15164 refs-fuse_2026.12.27-1_arm64.deb
+ 76ff01d5d7d9045c753c094a6cca2ef726836177 115264 refsprogs-dbgsym_2026.12.27-1_arm64.deb
+ 12bd3d00607fa5048faf25bc1d4726a92764a222 74564 refsprogs-udeb_2026.12.27-1_arm64.udeb
+ 1b906abd615049754f5734913a11cef8ae063aad 31988 refsprogs_2026.12.27-1_arm64.deb
+Checksums-Sha256:
+ fdfee447e494651972c53a33bb6af906492841d911337277bba929ec7783a806 93344 librefs-dev_2026.12.27-1_arm64.deb
+ 166a24e7e83b0e727f8f7a63685c94b8c80cd87936f53916e8aff91aef542f25 314328 librefs19-dbgsym_2026.12.27-1_arm64.deb
+ 5983ea9d614518f106dcb923f9b64812c69928d3ad7e572b1d3fed0c5f9f42b4 69216 librefs19_2026.12.27-1_arm64.deb
+ 1ed5a975288757e6707a1c2db91df04cb964b8eb4756e9b7a7b7b062f860d12f 7373 openrefs_2026.12.27-1_arm64.buildinfo
+ f2342b694b9d2addda54c5f4757a54ba601e56b468806e9aa6db8825c93bea6b 122240 refs-dkms_2026.12.27-1_all.deb
+ ea6d384a97368dcc3397eabaf99be34d267b7d3b7ebcb062558094a4df99b8d9 40868 refs-fuse-dbgsym_2026.12.27-1_arm64.deb
+ 6d031a06fffd4d64475fd8bc5fcad92ddd3fd7b4eea0ceff8d559389848fb4fe 2704 refs-fuse-default_2026.12.27-1_arm64.deb
+ d26c3c156e55a06fb0dea7d30c7cfdca57b4cf6516b8b45c1aa25155a6052329 15164 refs-fuse_2026.12.27-1_arm64.deb
+ 7c1292aa01061dbeba25f92300887720bda9feb5e03dfad6365b741a2f045878 115264 refsprogs-dbgsym_2026.12.27-1_arm64.deb
+ e12176fc17b62119d8b2c72b681cdfb4ef39b42b2d2f0626827fd8d5d677541f 74564 refsprogs-udeb_2026.12.27-1_arm64.udeb
+ da2877b730bb66a33d672662097e69324310999527206c5c1bda9fb26746e66c 31988 refsprogs_2026.12.27-1_arm64.deb
+Files:
+ c7d0731fd860afc6a885c07d027e0571 93344 libdevel optional librefs-dev_2026.12.27-1_arm64.deb
+ 6fb15e9d7d2fd03deac7b3f4cad82d24 314328 debug optional librefs19-dbgsym_2026.12.27-1_arm64.deb
+ cfffbf263041430bbd648eb024f2df41 69216 libs optional librefs19_2026.12.27-1_arm64.deb
+ faf9a451e443352e47f567465864c599 7373 otherosfs optional openrefs_2026.12.27-1_arm64.buildinfo
+ 6127fc221cb76f2e60946e3a1e51285b 122240 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ 19d3abddccc4607e30133b60ceba2a9d 40868 debug optional refs-fuse-dbgsym_2026.12.27-1_arm64.deb
+ fa9fce14a05469b55736d30a86dd523e 2704 otherosfs optional refs-fuse-default_2026.12.27-1_arm64.deb
+ e9bece1b35ea204baeb3b2e31c452707 15164 otherosfs optional refs-fuse_2026.12.27-1_arm64.deb
+ f2462cea76c80f982fac974d8fb5c195 115264 debug optional refsprogs-dbgsym_2026.12.27-1_arm64.deb
+ 45374759be3e3a145d463276eba6e227 74564 debian-installer optional refsprogs-udeb_2026.12.27-1_arm64.udeb
+ 1ed99637d7b11470e9071f68110d5a2b 31988 otherosfs optional refsprogs_2026.12.27-1_arm64.deb

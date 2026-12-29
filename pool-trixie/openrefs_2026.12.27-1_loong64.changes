@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: loong64 all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ 133fea6490bd01ea50da5e8bc6cb10d36f5c9ee5 288992 librefs-dev_2026.12.27-1_loong64.deb
+ 60bbe8e5e971690b5dd09522a79908b8165b929a 365196 librefs19-dbgsym_2026.12.27-1_loong64.deb
+ 647abd722a20f46b4133fa420717c715294bf9bf 92296 librefs19_2026.12.27-1_loong64.deb
+ 928a513c1f0b9331920f494b1139b557289fd93b 7588 openrefs_2026.12.27-1_loong64.buildinfo
+ 9bdfbd903f31ef5d6a200e0b026f0b5da7adc461 122200 refs-dkms_2026.12.27-1_all.deb
+ 16dd283b2d5f25adbb37d84d58cf16d7df47fa2b 40676 refs-fuse-dbgsym_2026.12.27-1_loong64.deb
+ 94cd091c92fed85f0691688a79f70942190cf2d1 2708 refs-fuse-default_2026.12.27-1_loong64.deb
+ ccfaef7d16b65aa469fb08354d6df8fc0d6db1d5 15676 refs-fuse_2026.12.27-1_loong64.deb
+ 23f2d97e61bb6107fdd3c7179d1faca0f22d3904 115264 refsprogs-dbgsym_2026.12.27-1_loong64.deb
+ 058ab30d9ad70d02ea96fae21e42b77eddd1d384 98596 refsprogs-udeb_2026.12.27-1_loong64.udeb
+ 7ec21771bcfb0166535e601ef65aebd42a890a14 32552 refsprogs_2026.12.27-1_loong64.deb
+Checksums-Sha256:
+ ec929a0b127b5ec3e091e56fc5ce5b6fa21cc0e1c44641c706d53d6e75f18eba 288992 librefs-dev_2026.12.27-1_loong64.deb
+ de2ab76788b2e47870733385ecee5624584f0775b76206902855f27f7a606663 365196 librefs19-dbgsym_2026.12.27-1_loong64.deb
+ b44c02abf391cfee6a54c39f068a343e9b000dea1b8284f99bbe006d724ec314 92296 librefs19_2026.12.27-1_loong64.deb
+ daab9a713acf65bd91e0d5a399ec85a17038bc401d288924c3f0a7d93fa27ac5 7588 openrefs_2026.12.27-1_loong64.buildinfo
+ 589a776c35894dbe25ec7a232f9d0fccb1ba5561ac01acb5309bc2831c74a749 122200 refs-dkms_2026.12.27-1_all.deb
+ ce173e92b7741ea150f54cfbffdfa6798cdbe298442d252327d7cc26acafc8c2 40676 refs-fuse-dbgsym_2026.12.27-1_loong64.deb
+ 361966136e655fc61eda844343e5173d3656da5fc0791c05a1b0a351885416c5 2708 refs-fuse-default_2026.12.27-1_loong64.deb
+ 71fab051123fa01686375337f5137ee6f1e396911abcba3f0010fc698199df72 15676 refs-fuse_2026.12.27-1_loong64.deb
+ 434b6345acdd66ed18f94177fdaa69eae8663cbd63cefe11ef35b00247a26125 115264 refsprogs-dbgsym_2026.12.27-1_loong64.deb
+ 07dc8a9a36c5dda114fcd868c31aeec89adefc6917dfc11f2d2d7d9fc27da3f5 98596 refsprogs-udeb_2026.12.27-1_loong64.udeb
+ f93b8751d752c9f83f29d6d93e20fd55dcc1a8bc234fc34e85414142011b3fa6 32552 refsprogs_2026.12.27-1_loong64.deb
+Files:
+ e9e86891af96d6ba0cc1f76479aa4bc9 288992 libdevel optional librefs-dev_2026.12.27-1_loong64.deb
+ 9689d2e2f347f1687de1712962682812 365196 debug optional librefs19-dbgsym_2026.12.27-1_loong64.deb
+ 98bc92722637712de1518dc9ddd2305d 92296 libs optional librefs19_2026.12.27-1_loong64.deb
+ 2ec0de52df70b36a3e35de9e4fa090b4 7588 otherosfs optional openrefs_2026.12.27-1_loong64.buildinfo
+ 4ce6c5bd8035270a09e49506bc71b104 122200 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ b3e9e0da270537106d73cd71098a15ce 40676 debug optional refs-fuse-dbgsym_2026.12.27-1_loong64.deb
+ 74680da7b62c4b607c6825585303315d 2708 otherosfs optional refs-fuse-default_2026.12.27-1_loong64.deb
+ 6ed6429faa92302be8fa4c8baabd2076 15676 otherosfs optional refs-fuse_2026.12.27-1_loong64.deb
+ a088ba49e6580e04afd5d4a4c2382050 115264 debug optional refsprogs-dbgsym_2026.12.27-1_loong64.deb
+ 954bb6455336bfae5193dabbbe2e9ecc 98596 debian-installer optional refsprogs-udeb_2026.12.27-1_loong64.udeb
+ f76b45693b134d8720d7c3542039df41 32552 otherosfs optional refsprogs_2026.12.27-1_loong64.deb

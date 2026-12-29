@@ -1,0 +1,67 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: source amd64 all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ 077fcc700fc0c21677800e5b94b2a3dba10def81 1541 openrefs_2026.12.27-1.dsc
+ eb8569f9bc8c2d8dcfc85b13400d2f5fbda036ca 749738 openrefs_2026.12.27.orig.tar.gz
+ 9bc43988c861490df0fd972733711c40bb61b872 5980 openrefs_2026.12.27-1.debian.tar.xz
+ ea06c9a1d8c69c7c461d9c14868ba6ff416665e6 116996 librefs-dev_2026.12.27-1_amd64.deb
+ 1b178b48c7ed92ce11bfa57ce4711a227b2a168b 372128 librefs19-dbgsym_2026.12.27-1_amd64.deb
+ b1d12b78ac7d031a8eaede55e8756c7881c185c3 96252 librefs19_2026.12.27-1_amd64.deb
+ ab4db9dba98e764eb5159fcf077163e79ecc31da 7777 openrefs_2026.12.27-1_amd64.buildinfo
+ 58d6e1b2ed5f696bc40d00be6259a7067d06df5d 122196 refs-dkms_2026.12.27-1_all.deb
+ 368ca56a68b527e1862cc5503c5f6a80a8216978 39988 refs-fuse-dbgsym_2026.12.27-1_amd64.deb
+ d314d68764d44d24790001813adf2b86310cd619 2704 refs-fuse-default_2026.12.27-1_amd64.deb
+ dc6650b63bde0d30b168fb5e4ce48f19f8b8e21e 15588 refs-fuse_2026.12.27-1_amd64.deb
+ 81fefb0f5d0cef86c2a7877cb541c8705293a796 109436 refsprogs-dbgsym_2026.12.27-1_amd64.deb
+ 76653a6e51025f3c4ed38ed1ea3bda940fb2321a 102204 refsprogs-udeb_2026.12.27-1_amd64.udeb
+ f6989780bc116a36f6e931a821b64bdbe7d0690d 34172 refsprogs_2026.12.27-1_amd64.deb
+Checksums-Sha256:
+ 9f885b78b27a17fa450916be473b62d11d04752d4971a8cbe3ceead7421a8c32 1541 openrefs_2026.12.27-1.dsc
+ 179ecf5571f97dc0247300a5cece900e2718cd396680e8e0c88c2016e7cf1d63 749738 openrefs_2026.12.27.orig.tar.gz
+ fd4d2246d526a342175bfda87b5cb5df17f7cbe09ad39e7d40d43cf4507f050d 5980 openrefs_2026.12.27-1.debian.tar.xz
+ f7d40c427bf6dd659a61a04c912243b46ab619de3cc413085936d63706a3e8a6 116996 librefs-dev_2026.12.27-1_amd64.deb
+ 9e31f6ebb6a1339e607e8d7f0b0ace8d8663baaa855fe7af1e75be426ed8ddc5 372128 librefs19-dbgsym_2026.12.27-1_amd64.deb
+ ceac79b0ed22c4574dcaaa631ab2fea4e22c7f03b49391a2a243b44f0401ac86 96252 librefs19_2026.12.27-1_amd64.deb
+ a854adfd667a56f5de832a0f58308b67d564dd05e9fa043fb5a8e065ff4b2851 7777 openrefs_2026.12.27-1_amd64.buildinfo
+ 08282afdfc38cd66cbeba862242497a7c8fc4709f784c25fd5e01295a25a70cd 122196 refs-dkms_2026.12.27-1_all.deb
+ 1c09eb38dc93e36d24d4f839354f4ef44f197a59e7453ff8410c3e705351e515 39988 refs-fuse-dbgsym_2026.12.27-1_amd64.deb
+ bf19be52216b6e753f8d5be08eedcb6a94d57daa83b318d5096e4bc2f6a04ff8 2704 refs-fuse-default_2026.12.27-1_amd64.deb
+ 608c966ad0db46175a1cc5c212e74aaec3ef992b91f868022f95f64d83e5969a 15588 refs-fuse_2026.12.27-1_amd64.deb
+ e40fbb63b8398e6defa3f0c8c79554e6c3a573efea9e94a9623d362ebd9f86b0 109436 refsprogs-dbgsym_2026.12.27-1_amd64.deb
+ a6eec19b705ec991d5c044cd991831be6bce9f95c4364a884637f27af5f47379 102204 refsprogs-udeb_2026.12.27-1_amd64.udeb
+ 1f13f4154d26fb3db9ba8b1f4de2657da2fd6a9a8aac5b9ea10fe1abdd61844f 34172 refsprogs_2026.12.27-1_amd64.deb
+Files:
+ e4bebcf9140375654337356c22325849 1541 otherosfs optional openrefs_2026.12.27-1.dsc
+ 43f5bd69c8fc4724e3ff4cb7f8135493 749738 otherosfs optional openrefs_2026.12.27.orig.tar.gz
+ a33ef1b6c76d1de35245d530b4952ca3 5980 otherosfs optional openrefs_2026.12.27-1.debian.tar.xz
+ b0c292f6f692a3f65fd1f56244655654 116996 libdevel optional librefs-dev_2026.12.27-1_amd64.deb
+ 8f1ef62662a5b93d418abd728198820e 372128 debug optional librefs19-dbgsym_2026.12.27-1_amd64.deb
+ 9e2a5483eed6d7b4c732f0e93c1fd8e3 96252 libs optional librefs19_2026.12.27-1_amd64.deb
+ d63ca3a0050a1e83f32d35c6131a54b7 7777 otherosfs optional openrefs_2026.12.27-1_amd64.buildinfo
+ 50c11925c57b7f60e3c411292fa7b0be 122196 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ fe4acaf853d8e8ded83d5ec90fb8c40b 39988 debug optional refs-fuse-dbgsym_2026.12.27-1_amd64.deb
+ aa83079d84ccc840c36835aba75aeb6e 2704 otherosfs optional refs-fuse-default_2026.12.27-1_amd64.deb
+ b1af22b374793f9b33d0f15fef159fff 15588 otherosfs optional refs-fuse_2026.12.27-1_amd64.deb
+ 39d2aa28336c4fcd8561377c0c616b27 109436 debug optional refsprogs-dbgsym_2026.12.27-1_amd64.deb
+ 0dcf723932bcf8ff197898b04ceb6efa 102204 debian-installer optional refsprogs-udeb_2026.12.27-1_amd64.udeb
+ ba95317fedaf02feecbd6fc0d75829d2 34172 otherosfs optional refsprogs_2026.12.27-1_amd64.deb

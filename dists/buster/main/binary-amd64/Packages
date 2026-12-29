@@ -1,62 +1,62 @@
 Package: librefs-dev
 Architecture: amd64
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Priority: optional
 Section: libdevel
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
-Installed-Size: 394
-Depends: librefs18 (= 2026.10.23-1)
-Filename: pool-buster/librefs-dev_2026.10.23-1_amd64.deb
-Size: 97552
-MD5sum: 3fc8d06cc4f5bb8f9ddaf29e2476325e
-SHA1: f12db09e30d55f6a4724c5c79e8e79c34d597d42
-SHA256: 06b90a920af720a04d0e9494c4b6f8fe90f3fb5c8599b8c019c271f1180e16e1
-SHA512: 933b564490ffbae1adf2c6ea89bfcd4c58fa8ffb50756dfe085e47210722e990ed4d1194bc2614f82a3c7370e3507d5cac762b681f90363245388f53d5dc16a0
-Homepage: https://github.com/unsound/refsprogs
+Installed-Size: 400
+Depends: librefs19 (= 2026.12.27-1)
+Filename: pool-buster/librefs-dev_2026.12.27-1_amd64.deb
+Size: 98460
+MD5sum: 3ec602f7d5ea4a545b5fed238c36abc7
+SHA1: 9697ba069fbd4ba35d6c7ac536e687ab426de1aa
+SHA256: ab7a731075eaf7b7040a0e8bc5c575b3c3a2f1549f961f76f0bc1f8f786c025b
+SHA512: c0664920256b53f6b5efe7329d1f39885e53f819ea18647af6da9780fdc9427747d5790a597e5b07cba739c3185849c8b538491d508734b3d71475eed57d3e7f
+Homepage: https://github.com/unsound/openrefs
 Description: read-only ReFS library (development)
  librefs provides a read-only interface for interacting with the ReFS filesystem
  filesystem used by recent versions of Microsoft Windows.
  .
  This package contains the development files.
 
-Package: librefs18-dbgsym
+Package: librefs19-dbgsym
 Architecture: amd64
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Auto-Built-Package: debug-symbols
 Multi-Arch: same
 Priority: optional
 Section: debug
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
-Installed-Size: 328
-Depends: librefs18 (= 2026.10.23-1)
-Filename: pool-buster/librefs18-dbgsym_2026.10.23-1_amd64.deb
-Size: 313284
-MD5sum: 881ba7633d3adb42a0d990e20be5f891
-SHA1: f20d3f3086a49cc6e2dfb98b78ba81ba738f4643
-SHA256: 626290ddca2853df3791dafdc6df0c3486ff6993132e14ee11c7468ecb3d0ee0
-SHA512: 47d6483198093843147c1733eb699b12fb83dfc0979723cebc9d6b63ac556bf7ef3bd0a754252b95ef78725d604d5e1c3af33d5d5d4d04c3ba150f32e1bedb77
-Description: debug symbols for librefs18
-Build-Ids: 7b36cd2ce331e8bfd11ff5d3877244154f52ccef
+Installed-Size: 330
+Depends: librefs19 (= 2026.12.27-1)
+Filename: pool-buster/librefs19-dbgsym_2026.12.27-1_amd64.deb
+Size: 315260
+MD5sum: 4d3313be36f2856995854fe0d5460f47
+SHA1: cd0f02db15ec6c58e234548e5f9704390b383143
+SHA256: 0ecb7a514c46bad0fafe86ef590e5992df3a8b03fb66a661c8d5dccb6ef28a99
+SHA512: 84b0ce1b4ca1199e10539f616147c56671f27294c271528af19c28a60304e7cc182b459ac646dff5add5de14ac5d9a26d33374b46fb923205a776178f01a12c5
+Description: debug symbols for librefs19
+Build-Ids: d913284ce63616b8b6dde179c574d2c6779f09bb
 
-Package: librefs18
+Package: librefs19
 Architecture: amd64
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 205
 Depends: libc6 (>= 2.14)
-Filename: pool-buster/librefs18_2026.10.23-1_amd64.deb
-Size: 77560
-MD5sum: adf68336bb90b0cc68f08c0154c02405
-SHA1: 2dc5087682721255a5423acacd36bc6c74a4086e
-SHA256: 6788d5df81f3a50feff36d867196b90c4d3ba126fbb698951717b83db9c7523b
-SHA512: 7d2952ed8ce0b68079c07cfe3bdfa2a830ed5b4d19f22a868c8336d857f1099fc08f07d95abbff3c3f3d5ab58c8d2d2b56874cdceb22fb14065f6af773af57da
-Homepage: https://github.com/unsound/refsprogs
+Filename: pool-buster/librefs19_2026.12.27-1_amd64.deb
+Size: 78332
+MD5sum: 2bc6e7ae74451e09780582515114cb46
+SHA1: ab5e686ba0cc018c57c8d7b98e0b4c43a744eb1f
+SHA256: c1b709a9021daf43042b8b9e47238a11af20d97d06bc8ecd0619ddc35efa3cda
+SHA512: 2ab5dc80c81c28792d0694c3cd0b97992a3ddb9b77f9f20a14a915786a800ab2ac082d8a3d40fde3edbe9e7af0c9ab4ef054d768052d02d21ce60989464eff12
+Homepage: https://github.com/unsound/openrefs
 Description: read-only ReFS library
  librefs provides a read-only interface for interacting with the ReFS filesystem
  filesystem used by recent versions of Microsoft Windows.
@@ -65,22 +65,22 @@ Description: read-only ReFS library
 
 Package: refs-dkms
 Architecture: all
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Priority: optional
 Section: otherosfs
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
-Installed-Size: 995
+Installed-Size: 1006
 Provides: refs-modules
 Depends: dkms (>> 2.1.1.2-5), file, libc6-dev | libc-dev
-Recommends: refsprogs (>= 2026.10.23-1)
-Filename: pool-buster/refs-dkms_2026.10.23-1_all.deb
-Size: 121588
-MD5sum: 8101b023616eaaad8c8f3a52b3202d47
-SHA1: 383d0a778ea47d83daefcecc42e97ccce500f5e4
-SHA256: a24279cee0adda5531c29676a97d89b18f9e4bff78ce42ee65d1c69ca2e91b0d
-SHA512: 75ddb538b3a0446ed3ce672d577bdec433dace79797d4131dac0bb283c832251215078f8ee624f0da575d916d59c6d811a8fd1d64ab3b55b805214b90d139a48
-Homepage: https://github.com/unsound/refsprogs
+Recommends: refsprogs (>= 2026.12.27-1)
+Filename: pool-buster/refs-dkms_2026.12.27-1_all.deb
+Size: 122240
+MD5sum: 6127fc221cb76f2e60946e3a1e51285b
+SHA1: 0198de2f695be024ca71c5661ebc1c8f40214943
+SHA256: f2342b694b9d2addda54c5f4757a54ba601e56b468806e9aa6db8825c93bea6b
+SHA512: af038e19c5f3bdbfcdea91ed50df81223583f3199e42d54afd193968c937891bd63d7fec1378fa9ac52c530a4bbd652c2063b0e53215df5861be80bcef00636e
+Homepage: https://github.com/unsound/openrefs
 Description: ReFS filesystem kernel modules for Linux
  refs-dkms uses DKMS to dynamically build a Linux kernel module to provide
  native read-only support for the ReFS filesystem used by recent versions of
@@ -88,99 +88,100 @@ Description: ReFS filesystem kernel modules for Linux
 
 Package: refs-fuse-dbgsym
 Architecture: amd64
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 56
-Depends: refs-fuse (= 2026.10.23-1)
-Filename: pool-buster/refs-fuse-dbgsym_2026.10.23-1_amd64.deb
-Size: 39816
-MD5sum: 4329480a8826566a893553e370747ab0
-SHA1: 7e85cb64b614cca98c1c2a22a3d0dff0e8de3091
-SHA256: f296337fc4f209f8887136f0d03e8ea02f237db4d46e761f0ab8b2a324db79fd
-SHA512: e1300d8e2298189c360d2a79138eb96d5ddfeec33caded10dd79b238757c0a9a8f1ba90bc4b63db4007f0cdf6a3a46e51cc1d90efefcd7e67d26565fc1157f78
+Depends: refs-fuse (= 2026.12.27-1)
+Filename: pool-buster/refs-fuse-dbgsym_2026.12.27-1_amd64.deb
+Size: 40244
+MD5sum: 38b22db4febe746463258dae58f9cb27
+SHA1: 624f57a2f0c09417341d35c2352b903709f18bf5
+SHA256: 04382d4db23d75db6c9e3a69d04bf74e5214ffcb23eae4a486a1a6d6deb2b925
+SHA512: b27feea4aee7c7f3c4d46322afd3ff8fc463d13cbab417ead62cefa662958d7ba948c62d20679340596a5232cf008b5db18f0c803c27c678fa82ddc71599d8bc
 Description: debug symbols for refs-fuse
-Build-Ids: 6b29f7a75f31c0f667248a358e410fd4c4fc95f1
+Build-Ids: 396ffa9cc56971a9393602655a999a12591b8866
 
 Package: refs-fuse-default
 Architecture: amd64
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Priority: optional
 Section: otherosfs
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 15
-Depends: refs-fuse (= 2026.10.23-1)
-Filename: pool-buster/refs-fuse-default_2026.10.23-1_amd64.deb
-Size: 2684
-MD5sum: b694495544abaee3343ff7ca9aa45c9c
-SHA1: a9f9a476dc64cf724777e62dafbd96ec4bdfb44a
-SHA256: bf4c9c6f2a323735be1e02297462994e7be9b11aa2b1552f75c089d909bc77fa
-SHA512: 58c68f1b92b32f6dc8b5289c69751f8904fca28a5240ec9e521a913d349fabdaedcc140596d34f395c1f0d27a19e09fb84878b34309c1c372886f298c6d72175
-Homepage: https://github.com/unsound/refsprogs
+Depends: refs-fuse (= 2026.12.27-1)
+Filename: pool-buster/refs-fuse-default_2026.12.27-1_amd64.deb
+Size: 2704
+MD5sum: aa83079d84ccc840c36835aba75aeb6e
+SHA1: d314d68764d44d24790001813adf2b86310cd619
+SHA256: bf19be52216b6e753f8d5be08eedcb6a94d57daa83b318d5096e4bc2f6a04ff8
+SHA512: 968167342c96204b57f5e992a0457dce0c503dd5ed09960cf70cc903cfcbded7ffdc7f83a015c1f2d043c2258f238cededa9c5f3eb9c8431fb559b800c59ddbe
+Homepage: https://github.com/unsound/openrefs
 Description: Read-only ReFS FUSE driver (default handler for refs volumes),
  This package installs symlinks to make refs-fuse the default handler for refs
  volumes.
 
 Package: refs-fuse
 Architecture: amd64
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Priority: optional
 Section: otherosfs
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 62
-Depends: libc6 (>= 2.14), libfuse3-3 (>= 3.2.3), librefs18 (= 2026.10.23-1), fuse3
-Filename: pool-buster/refs-fuse_2026.10.23-1_amd64.deb
-Size: 15464
-MD5sum: 87293e3b0a255f8ed0991d7475b91202
-SHA1: 4f61cf070e9075dcd80c91ecf5f7ed10a31b44ba
-SHA256: 5442f6b70363fcdbd6e61059d4520dbdcea900bb175cded8e177295ea956fcc4
-SHA512: d3faea315d119dbbe511f531df7898a32e3f3c959548f59fd89a9c6a0a5f057fd1eccfec6328a54c43c54a89ddcab5d973bd3c791f0472ba665583ffcb675236
-Homepage: https://github.com/unsound/refsprogs
+Depends: libc6 (>= 2.14), libfuse3-3 (>= 3.2.3), librefs19 (= 2026.12.27-1), fuse3
+Filename: pool-buster/refs-fuse_2026.12.27-1_amd64.deb
+Size: 15548
+MD5sum: e48e9cca8c5ccd36e8dc2ec2f51fa40b
+SHA1: 9cd630eba11358a3e0b886ae8e65eb2d8b665a63
+SHA256: b3f5bb1ec2c5a2b59d700027f638f25e94da6002858e9ff52584a8fdd1242923
+SHA512: 5b1222dccd3bc7c232a55893d1aa829571ff49e4f492c02d83f635f20ea07dd67e5cbb753e109934a95be147cc157d99298ad43f5909a5e6b3083f61b79f36ed
+Homepage: https://github.com/unsound/openrefs
 Description: Read-only ReFS FUSE driver,
  refs-fuse uses FUSE (Filesystem in Userspace) to provide support for the ReFS
  filesystem used by recent versions of Microsoft Windows.
 
 Package: refsprogs-dbgsym
 Architecture: amd64
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 162
-Depends: refsprogs (= 2026.10.23-1)
-Filename: pool-buster/refsprogs-dbgsym_2026.10.23-1_amd64.deb
-Size: 112520
-MD5sum: f02011e6289b415e7c5f49bfb0892dab
-SHA1: 0b8b8211c839647eb855d7864d328fef74c86783
-SHA256: f6356ba25cb0fcae43014f26ec7b6d718374225ed5945b68d650b969e05865c4
-SHA512: 2eb4fcf4f60b6e17cd7d9a7677b6ccac4c99a058d6ec443301d3e5a900f7446db5124575c99ff2d28d27215de55a85c47cdf44f34757292e146686cb14f07b82
+Depends: refsprogs (= 2026.12.27-1)
+Filename: pool-buster/refsprogs-dbgsym_2026.12.27-1_amd64.deb
+Size: 112536
+MD5sum: b080703bfc5a5853f6b0a53f612d26a0
+SHA1: a1e3e68b4013e705f6d77367492ecdb6203eb093
+SHA256: 193e31947a697441441748835cec1789523f4dd2542a5f8d07cb82bbf8d25935
+SHA512: c2afcb7d22ba387cbc74429a9af7bb5127c3db07382b30043d156d1ba8f75be9e6feaaa0e1535c61b58a32ea408bf2be32d02da34941c15cff2d8f6688cf7139
 Description: debug symbols for refsprogs
-Build-Ids: 3c2c82408d882f12867547985985188f1116cf2a 8fd4f2ffe336a55b4038a4e8f2d73823d063ee0d b07e11e2480913cf9dd937638806c5043c159499 b8a14bf90b63d6c6c060a38e7bba0a04cb37b6e3 dd613cf0ae0aa49a2e786c1f36e01fa577bbb0bc eaec27446fe1d79d59eea0d7f4db6345eb07ada9
+Build-Ids: 26d714c9c88d15247fe6f8343b6b47d7b8fe136e 2b742ff1836fde994a3be4d016fb135a3dc05cce 44dab26b026f093e2bf6b6bcfe6326022b400b70 7a802352182d3532076dffe8b231d925bcc5be23 9ba9a095a75041f508a02ea1f0821769bd19a9de e6014bf56beab92ef4007b01231eb758dc760a48
 
 Package: refsprogs
 Architecture: amd64
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Priority: optional
 Section: otherosfs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 141
-Depends: libc6 (>= 2.14), librefs18 (= 2026.10.23-1)
-Filename: pool-buster/refsprogs_2026.10.23-1_amd64.deb
-Size: 33764
-MD5sum: 31d2678059e03925e5747ee778a35612
-SHA1: 030c7816b5a3e4e5d1b18a9195ea0d3f1a94689a
-SHA256: ccb5749d06431a08941e111cdc06e8e7e9317eb5d273aafecda9078ec16c4ba0
-SHA512: cbb8e4c0f169953efffaf834330f570d528981affbfd1ecd3d9cb303b8e4fdb03637251debd8c0c9736fb5d2996560c7f8577ba370de6c0736d1b3c4cae55467
-Homepage: https://github.com/unsound/refsprogs
+Depends: libc6 (>= 2.14), librefs19 (= 2026.12.27-1)
+Filename: pool-buster/refsprogs_2026.12.27-1_amd64.deb
+Size: 33776
+MD5sum: f2453829ac9485cac5f55f7efff02339
+SHA1: 8565eb35910ceb6002c46b1187bcd5d0a7002593
+SHA256: abda5ef8793ea3daeb1f8de0d9aca192c53a36bc98264658ec69ee6f0871687c
+SHA512: f1e371ff46935fd79c69dbc925b4b7e6426a802a80a38456516a37ca48a66761e73217f31bdc73b8d4eb0210c88a053467a909e2b987e25f6bc5a612002e3b89
+Homepage: https://github.com/unsound/openrefs
 Description: Read-only ReFS progs,
- refsprogs includes 'refls', 'refcat', useful for listing and retrieving data
+ refsprogs includes 'refsls', 'refscat', useful for listing and retrieving data
  from ReFS volumes, 'refsimage' for capturing an image of the ReFS filesystem
  and 'redb' / 'refsinfo' which allows access to the metadata of the filesystem
  for debugging and development.

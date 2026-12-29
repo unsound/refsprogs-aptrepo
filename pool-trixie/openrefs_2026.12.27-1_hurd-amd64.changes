@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: hurd-amd64 all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ 90e7bc8b271076a4ef6b117d8110149637fa073f 114036 librefs-dev_2026.12.27-1_hurd-amd64.deb
+ 7758f1efcd65d48350ffb02c337795f2bc1e63af 366720 librefs19-dbgsym_2026.12.27-1_hurd-amd64.deb
+ 3207a0d324f4f6fc7889d46c5c419e831e5642b2 93136 librefs19_2026.12.27-1_hurd-amd64.deb
+ b42ac6f6eed98e52471e470136e6b3bacccbc984 7977 openrefs_2026.12.27-1_hurd-amd64.buildinfo
+ 91b26a965212167aceecfb191c33ee45febbb14c 122184 refs-dkms_2026.12.27-1_all.deb
+ 959f11b3f8116513a17411484bb6b2114d685433 23848 refs-fuse-dbgsym_2026.12.27-1_hurd-amd64.deb
+ f94ef61fec965337b93ad7356751d5f22bf7e852 2704 refs-fuse-default_2026.12.27-1_hurd-amd64.deb
+ 61de461ecc970e123b7fb30d186f649567014b77 13292 refs-fuse_2026.12.27-1_hurd-amd64.deb
+ 979b4876e317aca1112893dfc9e77914311c5c2d 121628 refsprogs-dbgsym_2026.12.27-1_hurd-amd64.deb
+ ad4808d991369a11cae2b290ded49a8f8eae6424 96920 refsprogs-udeb_2026.12.27-1_hurd-amd64.udeb
+ 413bc28ed1b92728e1453ab84aaaf12280999d92 34684 refsprogs_2026.12.27-1_hurd-amd64.deb
+Checksums-Sha256:
+ 21e015d0b960c2eafbf2986e047ea81ec24a3b048e28a5e183c0e4547ff2d766 114036 librefs-dev_2026.12.27-1_hurd-amd64.deb
+ 1b6a88c02ba7777ee7df4f1fc8f458df5c30e0a53b43fc1fbda15f2c3b459326 366720 librefs19-dbgsym_2026.12.27-1_hurd-amd64.deb
+ 7705e583218eb3e31aab04d84a9f33f2b98cd9d83191f40206a3814590945faa 93136 librefs19_2026.12.27-1_hurd-amd64.deb
+ bc9c8fc2caf4a85c821b4e8c8256473e5ea23e2486881569718619ebad893a63 7977 openrefs_2026.12.27-1_hurd-amd64.buildinfo
+ ecfcd351961220cc8b6c14f613e86b379799359fd5268f97ace0860c01cdc4d7 122184 refs-dkms_2026.12.27-1_all.deb
+ 61ffcd89c6819ef168f2d45c3d354a815a10350c1d33a6ea401ad9747957fd0b 23848 refs-fuse-dbgsym_2026.12.27-1_hurd-amd64.deb
+ bfb9cb4831b6e387cccb8ba59e323c8d9f277be9b9990129581ea37d402db9ac 2704 refs-fuse-default_2026.12.27-1_hurd-amd64.deb
+ d1674ecdea1422f2a1a5a81da21a4e826f73e83bd0a101ff3c24b75f564ff065 13292 refs-fuse_2026.12.27-1_hurd-amd64.deb
+ 29fb3c9734d292c68e2d988af0ffa4115cd91fe938017e1147e6236ae10f3968 121628 refsprogs-dbgsym_2026.12.27-1_hurd-amd64.deb
+ de730cc6dd1e33499c61867864259c7edd23373dc4f2d782ae7121f0ea9aad1e 96920 refsprogs-udeb_2026.12.27-1_hurd-amd64.udeb
+ b2bbcd43dbb1dd2819677bcbcde52c6c5d7fa0f199c02a89ebd30f9ee000abf6 34684 refsprogs_2026.12.27-1_hurd-amd64.deb
+Files:
+ 46075fa7113da271b069b80d3318be42 114036 libdevel optional librefs-dev_2026.12.27-1_hurd-amd64.deb
+ c93718e679342c30582dd1886d98541d 366720 debug optional librefs19-dbgsym_2026.12.27-1_hurd-amd64.deb
+ 5685263aa1b2fd27e5219c13145be443 93136 libs optional librefs19_2026.12.27-1_hurd-amd64.deb
+ 5903963802d1df297bbfe35bd5da69fe 7977 otherosfs optional openrefs_2026.12.27-1_hurd-amd64.buildinfo
+ f95263607483328a6e035ade6bd932c3 122184 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ be84d43dd6be76d728e5a0841a985981 23848 debug optional refs-fuse-dbgsym_2026.12.27-1_hurd-amd64.deb
+ 5c77ed08ac17f641441811980b450ddd 2704 otherosfs optional refs-fuse-default_2026.12.27-1_hurd-amd64.deb
+ 71e9e5373dd719824424ede1d84b8398 13292 otherosfs optional refs-fuse_2026.12.27-1_hurd-amd64.deb
+ 17d4899db1f72c98ad0600c114edbba4 121628 debug optional refsprogs-dbgsym_2026.12.27-1_hurd-amd64.deb
+ c9b0e15cef14c9294c18f93268edfe5d 96920 debian-installer optional refsprogs-udeb_2026.12.27-1_hurd-amd64.udeb
+ f89c740f12d1bde1091c90736d924a52 34684 otherosfs optional refsprogs_2026.12.27-1_hurd-amd64.deb

@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: riscv64 all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ c5bf2b495b41fd9967be99130eddfd5083cae847 262988 librefs-dev_2026.12.27-1_riscv64.deb
+ 39fffce0c135c583b01cc3baeff7005447bfc64b 318800 librefs19-dbgsym_2026.12.27-1_riscv64.deb
+ c22d6519973f6d52af2fc0f916d55623044d9339 91188 librefs19_2026.12.27-1_riscv64.deb
+ 0b5512eff717c0105f344ede96c1dbf312437c7b 7640 openrefs_2026.12.27-1_riscv64.buildinfo
+ 58d6e1b2ed5f696bc40d00be6259a7067d06df5d 122196 refs-dkms_2026.12.27-1_all.deb
+ c79d8d6ce4618d36f8876c9fb0dcae021e0021bf 38056 refs-fuse-dbgsym_2026.12.27-1_riscv64.deb
+ a31ff53e77449e17c69c84972453791688b64d99 2708 refs-fuse-default_2026.12.27-1_riscv64.deb
+ 426c6314a0b7f122b2015c17206a705c18e9222b 15312 refs-fuse_2026.12.27-1_riscv64.deb
+ cbf6070a27dd0842faf9665a96b051d0e64a1758 109480 refsprogs-dbgsym_2026.12.27-1_riscv64.deb
+ 857e3cb557d026bc1e48744fbbd383913bd3ce7c 97012 refsprogs-udeb_2026.12.27-1_riscv64.udeb
+ 7db815fe66028fa161d0bda5271fccc6ebe6a5ee 33276 refsprogs_2026.12.27-1_riscv64.deb
+Checksums-Sha256:
+ 0380fff0a16973f357b364e22c0ab60dd9309757106776d6006637fde9ce40da 262988 librefs-dev_2026.12.27-1_riscv64.deb
+ dedd0c5566a34eda1d546e17b09deb4993f6fdb8045a4e6cbefeaabfa328155a 318800 librefs19-dbgsym_2026.12.27-1_riscv64.deb
+ cb42e38773115726f52b040aec071d69e0db3a2603db229a4a56cabb1f40ac23 91188 librefs19_2026.12.27-1_riscv64.deb
+ 3fc0c3a0c4b1c953c03d9b5e31455491ff955c6aebd545533706c0515c46df22 7640 openrefs_2026.12.27-1_riscv64.buildinfo
+ 08282afdfc38cd66cbeba862242497a7c8fc4709f784c25fd5e01295a25a70cd 122196 refs-dkms_2026.12.27-1_all.deb
+ a4a262d24c1c12185c7c04268c3e358d8f38fbfd0d9a0e1d156efb1873aa5966 38056 refs-fuse-dbgsym_2026.12.27-1_riscv64.deb
+ 776651208c9f776c37df42d4919d838a9b3ba484f3b48713a9186c5ed2413217 2708 refs-fuse-default_2026.12.27-1_riscv64.deb
+ 283fbf9fc73f976dded9117685980ec67e1d53942d7373862acb1dec54ba70be 15312 refs-fuse_2026.12.27-1_riscv64.deb
+ 0ea06be1ec8237aa591c1b07fed7642ae3b976adb88509ff26b033edf4fbb2e2 109480 refsprogs-dbgsym_2026.12.27-1_riscv64.deb
+ 9c85ef6068142b9a93056b0f3d77fc625dddff143b16db91ed1f139fd99848a8 97012 refsprogs-udeb_2026.12.27-1_riscv64.udeb
+ 94aff482423ed641ca50b0c5d5105fd1054f33e4b2202e85f6312eaff83355b5 33276 refsprogs_2026.12.27-1_riscv64.deb
+Files:
+ 43c17ef565c85505251ed6d46a20d49e 262988 libdevel optional librefs-dev_2026.12.27-1_riscv64.deb
+ d96919e94ceacaad0e0d567c090019d7 318800 debug optional librefs19-dbgsym_2026.12.27-1_riscv64.deb
+ d9c84b7d1748324abdc37124ed99e477 91188 libs optional librefs19_2026.12.27-1_riscv64.deb
+ 3e42a2edb6176ef1c69278a3efdb78e4 7640 otherosfs optional openrefs_2026.12.27-1_riscv64.buildinfo
+ 50c11925c57b7f60e3c411292fa7b0be 122196 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ 8b6f15cf6dee9c45cc4c4282e0eafe72 38056 debug optional refs-fuse-dbgsym_2026.12.27-1_riscv64.deb
+ 46e99e61fd88f7f7e89c2ec8d522042b 2708 otherosfs optional refs-fuse-default_2026.12.27-1_riscv64.deb
+ 093ec577568c0c58b3ef96cdb3d9c438 15312 otherosfs optional refs-fuse_2026.12.27-1_riscv64.deb
+ e55d27275275b89d7ba4a11dae9cb9ea 109480 debug optional refsprogs-dbgsym_2026.12.27-1_riscv64.deb
+ 08547ae504120073de7b54ad3cb451fc 97012 debian-installer optional refsprogs-udeb_2026.12.27-1_riscv64.udeb
+ 9a6cab239fd86f81effb8f5898404c01 33276 otherosfs optional refsprogs_2026.12.27-1_riscv64.deb

@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: i386 all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ 77356bfced067743c2cde8c6b6bdaaae489b72b4 132932 librefs-dev_2026.12.27-1_i386.deb
+ 8f49571959e83d7fa8386956066667fe0f26459c 349416 librefs19-dbgsym_2026.12.27-1_i386.deb
+ 38a7aee8ea381b69d95129428988bb87cc348bc8 110872 librefs19_2026.12.27-1_i386.deb
+ 40649e38fd1b798d81d0161f3de52fa81f96dc57 7562 openrefs_2026.12.27-1_i386.buildinfo
+ 58d6e1b2ed5f696bc40d00be6259a7067d06df5d 122196 refs-dkms_2026.12.27-1_all.deb
+ 15196d3e32deb371cef16e65d8db6858f8558ade 37152 refs-fuse-dbgsym_2026.12.27-1_i386.deb
+ 24d0a1938656dc84d1640beb961b9efc4e7c04dd 2704 refs-fuse-default_2026.12.27-1_i386.deb
+ bdbd7471e73adc247f67fd478cf2cc424294de1c 16484 refs-fuse_2026.12.27-1_i386.deb
+ 1a249ab291300497e68eb751317fa121e6103422 107644 refsprogs-dbgsym_2026.12.27-1_i386.deb
+ 6909c29eb4c037bc1ccbfa43bdf0e0bc9de9c729 117468 refsprogs-udeb_2026.12.27-1_i386.udeb
+ 9754b1dc8a134420067581676088a98f1830ef89 35356 refsprogs_2026.12.27-1_i386.deb
+Checksums-Sha256:
+ 376c4c35681fccd1577fde00755bf540567de56d1e96314162047756095206e7 132932 librefs-dev_2026.12.27-1_i386.deb
+ 1df55e587f1ccf4e6ab0ff546a5a3e1c3c13dfe59560518fd30330d7bb5f549a 349416 librefs19-dbgsym_2026.12.27-1_i386.deb
+ 27f2ba2e4dafe0343316db30ff5ee352236e4e35f0652b0be1aefed2675e1971 110872 librefs19_2026.12.27-1_i386.deb
+ 3ee8924d952405d9850513589cbcbcf0273392ff9dba26e6fef4f07957bad0ed 7562 openrefs_2026.12.27-1_i386.buildinfo
+ 08282afdfc38cd66cbeba862242497a7c8fc4709f784c25fd5e01295a25a70cd 122196 refs-dkms_2026.12.27-1_all.deb
+ 14e8aa3a21c78874386613613b68ac0c58aa431e943bb0cadebded60f7669174 37152 refs-fuse-dbgsym_2026.12.27-1_i386.deb
+ 8f4af4447a05d99e1f7196f4c01b233b7f82a59f390a63b6d06fd3589c2a3c86 2704 refs-fuse-default_2026.12.27-1_i386.deb
+ 09d31b5ce29d0015f6cb6a3e0d6cdd117c7d15160939a9eaa3115499985a39d7 16484 refs-fuse_2026.12.27-1_i386.deb
+ 21df46e3f42a9f9573b5874e07125d0aca1564d6f5bdd90c1205679812223e6f 107644 refsprogs-dbgsym_2026.12.27-1_i386.deb
+ c45d9ba4b6cbec9b4ec510f2578bcf2db2796f74d95b7d2b4f845ab1faab1d9e 117468 refsprogs-udeb_2026.12.27-1_i386.udeb
+ 18833b6f773f137eece00a35f23bdcd4f9b5f4991ca535c7ef15884ed5de78ec 35356 refsprogs_2026.12.27-1_i386.deb
+Files:
+ a2246222dfa2489ae2ce3fc1994c41d4 132932 libdevel optional librefs-dev_2026.12.27-1_i386.deb
+ 7acb321718a949ef574c47f0d2daffb1 349416 debug optional librefs19-dbgsym_2026.12.27-1_i386.deb
+ e52e9ab842e02c862642badd64d4c57a 110872 libs optional librefs19_2026.12.27-1_i386.deb
+ 87409c12eab9ef463383521d916a7741 7562 otherosfs optional openrefs_2026.12.27-1_i386.buildinfo
+ 50c11925c57b7f60e3c411292fa7b0be 122196 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ 361d1d4b7d0ed75401369303e34e431a 37152 debug optional refs-fuse-dbgsym_2026.12.27-1_i386.deb
+ 38064ff0a616ffe966593494639c3be9 2704 otherosfs optional refs-fuse-default_2026.12.27-1_i386.deb
+ d60e19f593526bc969bded7f4d3d6bc3 16484 otherosfs optional refs-fuse_2026.12.27-1_i386.deb
+ da2de58a812ad39c68042826c5dafa8a 107644 debug optional refsprogs-dbgsym_2026.12.27-1_i386.deb
+ eeef57e0d54682fae5de8bd5e2b0dbed 117468 debian-installer optional refsprogs-udeb_2026.12.27-1_i386.udeb
+ f0496465b3d623df31eb61e319aa28cd 35356 otherosfs optional refsprogs_2026.12.27-1_i386.deb

@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: powerpc all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ 9345b3b6fbd48240f9b268f582be7aa0eaca045e 111516 librefs-dev_2026.12.27-1_powerpc.deb
+ 2b0d29db5e8545b503a5388970fc436c8232b180 350356 librefs19-dbgsym_2026.12.27-1_powerpc.deb
+ e6d7af7dfbbc33671a9029de2172b5e42017037a 93036 librefs19_2026.12.27-1_powerpc.deb
+ c3ffc12e7255e103b922ecbb83cf2fefabf707f3 7588 openrefs_2026.12.27-1_powerpc.buildinfo
+ 9bdfbd903f31ef5d6a200e0b026f0b5da7adc461 122200 refs-dkms_2026.12.27-1_all.deb
+ a772b9003a736ffc3f2bf412cae14bb5869b1088 39928 refs-fuse-dbgsym_2026.12.27-1_powerpc.deb
+ ea771b2e62b0e4f0124d2b1bb0c65dedb97ffa40 2708 refs-fuse-default_2026.12.27-1_powerpc.deb
+ 8ca5e31415b3852016ea07e2f18ceb6aff243d1a 16020 refs-fuse_2026.12.27-1_powerpc.deb
+ 0d4a6ef864eff06c0d12c8400751ff4ff94a11ef 115956 refsprogs-dbgsym_2026.12.27-1_powerpc.deb
+ cc60460af4597e5207678b9fd73aacb34fb17233 99288 refsprogs-udeb_2026.12.27-1_powerpc.udeb
+ edbfaf16ff8d020154916f0a55a5702b35f4906e 37400 refsprogs_2026.12.27-1_powerpc.deb
+Checksums-Sha256:
+ 89c351567d97e91fa7ab8e88b7f1ea3a8a529bc7ad194605035e98b1a0634696 111516 librefs-dev_2026.12.27-1_powerpc.deb
+ 9e545b1cb9c906ddbdda6e172921afb1f4a37c87b6180115ab3544e6acd7085e 350356 librefs19-dbgsym_2026.12.27-1_powerpc.deb
+ 93eb5f9bd130b2b3d99f93d25ce5e2c7aeea73897a13c0b0bd4db8ef384b67df 93036 librefs19_2026.12.27-1_powerpc.deb
+ 9dd3b1bcee6f84d053df2f501319da9fa1368cecca78c077a68bede80044812c 7588 openrefs_2026.12.27-1_powerpc.buildinfo
+ 589a776c35894dbe25ec7a232f9d0fccb1ba5561ac01acb5309bc2831c74a749 122200 refs-dkms_2026.12.27-1_all.deb
+ 333dfb410c99670a6f44638d9e9f49cedc7b044174dcbe7b1b22af273f633205 39928 refs-fuse-dbgsym_2026.12.27-1_powerpc.deb
+ 4028738dd481516d4db21dcf20c2302cb85207513b9985fc85bd80865955d9bb 2708 refs-fuse-default_2026.12.27-1_powerpc.deb
+ f079406074fa432b40425ae6b747c4293bf48dd02f1ccce57cd0122891268d42 16020 refs-fuse_2026.12.27-1_powerpc.deb
+ 0167b28d11d9bd4e2be547d25ac860b7ed173ec83a7df9d35c9e1a99ccb33ac9 115956 refsprogs-dbgsym_2026.12.27-1_powerpc.deb
+ 806e62e4e19dec995b8f0fd45f89908ccc4f4512b6bb52892819a646e753da2d 99288 refsprogs-udeb_2026.12.27-1_powerpc.udeb
+ 14be15d1901bce9f3108e88c72817d3ee4c47110f86792980795232dc3004208 37400 refsprogs_2026.12.27-1_powerpc.deb
+Files:
+ 4b50c58e83c1ccec58b9c0106c133042 111516 libdevel optional librefs-dev_2026.12.27-1_powerpc.deb
+ f2c29ead7a79708677dd6209ffdd92a5 350356 debug optional librefs19-dbgsym_2026.12.27-1_powerpc.deb
+ fc5f2c08ef394e826b61d390933617c4 93036 libs optional librefs19_2026.12.27-1_powerpc.deb
+ ebb081eb13666e2ce8e4a1892505c704 7588 otherosfs optional openrefs_2026.12.27-1_powerpc.buildinfo
+ 4ce6c5bd8035270a09e49506bc71b104 122200 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ a76c54fdd90b0e9869f8f233e25f032b 39928 debug optional refs-fuse-dbgsym_2026.12.27-1_powerpc.deb
+ fb60700c7185d7f78db5f2c199e65934 2708 otherosfs optional refs-fuse-default_2026.12.27-1_powerpc.deb
+ e940f41a47aada173cb715b4bb1f4319 16020 otherosfs optional refs-fuse_2026.12.27-1_powerpc.deb
+ 4191d7106e336924a6d5c877e61651e8 115956 debug optional refsprogs-dbgsym_2026.12.27-1_powerpc.deb
+ a15e63159bd349278515c0a51e63cd9d 99288 debian-installer optional refsprogs-udeb_2026.12.27-1_powerpc.udeb
+ 4997fb2d4e990915072bdd73cc48e1e7 37400 otherosfs optional refsprogs_2026.12.27-1_powerpc.deb

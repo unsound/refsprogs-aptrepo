@@ -1,62 +1,62 @@
 Package: librefs-dev
 Architecture: hppa
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Priority: optional
 Section: libdevel
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
-Installed-Size: 436
-Depends: librefs18 (= 2026.10.23-1)
-Filename: pool-trixie/librefs-dev_2026.10.23-1_hppa.deb
-Size: 124248
-MD5sum: 197ad35df8aa90790aa92ce6787a54fd
-SHA1: 8697a843a61ea8574d93f5075007c24791a73710
-SHA256: 37bea2b76e61bacc88272b592e81eb6977a5dfa330e9f3398e6bd6b142786c35
-SHA512: 6c59a5e4f3b32069ba2c3602e782f71afded549f7cc0200e714d88ca8f6bde4755cef2d7d66e86b8925df8c06956c5d0a894c9b50ce81bcc6cfc1244211c9cb4
-Homepage: https://github.com/unsound/refsprogs
+Installed-Size: 441
+Depends: librefs19 (= 2026.12.27-1)
+Filename: pool-trixie/librefs-dev_2026.12.27-1_hppa.deb
+Size: 124904
+MD5sum: d21dd8d669d2db6285d340b4458e0e32
+SHA1: 0fab0cb5807fe707bc2ee5728fbf082cd98a4c4b
+SHA256: 2e72b0324bbaf0c64ae06b3da391022f5efcea50eff61d00b20b0ba5d3658480
+SHA512: 5f26a23265ff72c6204c4f4f9677069d2fec149ff489ab170821fe32b0847861606f27f7067a247eb374c34abc71b94a3fdc9d333e92395924d172b895d66c1b
+Homepage: https://github.com/unsound/openrefs
 Description: read-only ReFS library (development)
  librefs provides a read-only interface for interacting with the ReFS filesystem
  filesystem used by recent versions of Microsoft Windows.
  .
  This package contains the development files.
 
-Package: librefs18-dbgsym
+Package: librefs19-dbgsym
 Architecture: hppa
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Auto-Built-Package: debug-symbols
 Multi-Arch: same
 Priority: optional
 Section: debug
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
-Installed-Size: 335
-Depends: librefs18 (= 2026.10.23-1)
-Filename: pool-trixie/librefs18-dbgsym_2026.10.23-1_hppa.deb
-Size: 321952
-MD5sum: 3d1cac90001dae10cc595a37c1ef73a3
-SHA1: 18647e2906d66543688540a21699a5df91fa17e2
-SHA256: 24253f6ad2778b60b4600e77b226ccf6e1d92ea55ad1833e6411845cee2f3923
-SHA512: 79ba09198f92ff7b781d0bd52ed47a6a347381ddfe3430aa389c97f34932311b1d6b4c6932692c60f0f749caaea7e5fae896e02b17a2475dd8957bf4db93f370
-Description: debug symbols for librefs18
-Build-Ids: 116f00fe53df73f056213dec88eba7320f3c659d
+Installed-Size: 336
+Depends: librefs19 (= 2026.12.27-1)
+Filename: pool-trixie/librefs19-dbgsym_2026.12.27-1_hppa.deb
+Size: 323240
+MD5sum: 2ed747c57c16682cc08d160d5f1dd21a
+SHA1: 4ef84a8777f67fec80c6e4a7cea0bcc0ea5fb1bb
+SHA256: 655988eaf16bba61deefb28f7f929f972a2df592b1dab5ebf1c0b8ab1a562a77
+SHA512: 635f3cb0d5b696ef9663fcf3da50fde387c5e4d8ab500af4baabafb60a26b22310eefcf74cb023cbd6686036acc26d565f33152a28b33402799d2068dd87f497
+Description: debug symbols for librefs19
+Build-Ids: e792b0ab3f0457929e0b0779b5f01b4fb2c799a7
 
-Package: librefs18
+Package: librefs19
 Architecture: hppa
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 280
 Depends: libc6 (>= 2.34)
-Filename: pool-trixie/librefs18_2026.10.23-1_hppa.deb
-Size: 104888
-MD5sum: 83cdc7003309a8b0308378d47045abaf
-SHA1: 81c21190dbe3399dc75bfb299eb749cd7c06587c
-SHA256: ba5ac40a8053506a157e1040a649dc720ca2001900f27570d47591d388c267eb
-SHA512: ebfa8134ec438a6dbdac060c2c6e0595d384786c1e83374dc7c477ecb3e4be1a7abe38ee1a45b7d94e1c747e57efbf1f17f3e1ec0b65cd6fa03ba2adf76463f6
-Homepage: https://github.com/unsound/refsprogs
+Filename: pool-trixie/librefs19_2026.12.27-1_hppa.deb
+Size: 105004
+MD5sum: 2efd255281b01e5c8ee3b2ba61be48c2
+SHA1: 23766b9bad15f5de0dab22e86c8ddd52d5eeaa11
+SHA256: 8de214b1691c518ea60c10b767b6391fd40896f08dfb2db8ef569065118a244a
+SHA512: bfb54a824ca07fd06ad13d2ee6504d945a10b3e7389fd37b0845281702bd6c24efe86a3f844bfe03cd49304b26fbcf68fbfad85560bf6d4426114b996dda3f54
+Homepage: https://github.com/unsound/openrefs
 Description: read-only ReFS library
  librefs provides a read-only interface for interacting with the ReFS filesystem
  filesystem used by recent versions of Microsoft Windows.
@@ -65,22 +65,22 @@ Description: read-only ReFS library
 
 Package: refs-dkms
 Architecture: all
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Priority: optional
 Section: otherosfs
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
-Installed-Size: 995
+Installed-Size: 1006
 Provides: refs-modules
 Depends: dkms (>> 2.1.1.2-5), file, libc6-dev | libc-dev
-Recommends: refsprogs (>= 2026.10.23-1)
-Filename: pool-trixie/refs-dkms_2026.10.23-1_all.deb
-Size: 121500
-MD5sum: aa79717d7ff084ee35ca6e8b4a7160cc
-SHA1: 4b97cd9522170ecdb6be32bdb97874dc3d8ea42b
-SHA256: 44647fbdd35ce5c422ef10243d644cb99be1e0eda4f1d4b4ede08fb4f98e9aa2
-SHA512: 3dfddbeebb6c08425fb0c263ceda837e778ca545ac68a36e54e60e55b4a5d38f919d280d2d98d6d13c97dff0f6ee1ae15b178d1250e2783249e92eae2af9f93e
-Homepage: https://github.com/unsound/refsprogs
+Recommends: refsprogs (>= 2026.12.27-1)
+Filename: pool-trixie/refs-dkms_2026.12.27-1_all.deb
+Size: 122200
+MD5sum: 4ce6c5bd8035270a09e49506bc71b104
+SHA1: 9bdfbd903f31ef5d6a200e0b026f0b5da7adc461
+SHA256: 589a776c35894dbe25ec7a232f9d0fccb1ba5561ac01acb5309bc2831c74a749
+SHA512: a86c6024cda954cd99ccbaa6eb8a18e237b4e870b0737021e9847d51ebda9779e447146f949794f574e557fd21c0a57778b9e00acf457e4d3ced157a41fca542
+Homepage: https://github.com/unsound/openrefs
 Description: ReFS filesystem kernel modules for Linux
  refs-dkms uses DKMS to dynamically build a Linux kernel module to provide
  native read-only support for the ReFS filesystem used by recent versions of
@@ -88,99 +88,100 @@ Description: ReFS filesystem kernel modules for Linux
 
 Package: refs-fuse-dbgsym
 Architecture: hppa
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 70
-Depends: refs-fuse (= 2026.10.23-1)
-Filename: pool-trixie/refs-fuse-dbgsym_2026.10.23-1_hppa.deb
-Size: 38000
-MD5sum: 5c59e5a5b83c3e3ea568d999545ce7fc
-SHA1: 378d74e1fd48cf23cbb8312c40f85a34988ff7a8
-SHA256: e8986e1f6a87094b30625ddfdafac1469fe0aad87f2d5dac620ee89102d91ce3
-SHA512: 50c8dfef50645bb81f9f80fe5098bd83ed21b45afc212b30d74fa925c4c8201c5a6f245f266c0d7d5cfffd471cd648ad31eb08ca3699a17e308d512ef101e583
+Depends: refs-fuse (= 2026.12.27-1)
+Filename: pool-trixie/refs-fuse-dbgsym_2026.12.27-1_hppa.deb
+Size: 38108
+MD5sum: d959dd19e3f64a879a0454d6346d1e0c
+SHA1: 16979b65bf9210b6492859b3dd34d8ba8047a2f0
+SHA256: 0ad502827423ecea390afa31a1ba2ca45bd9597cd9eb0251d74d62546587cd7f
+SHA512: 479ae2d96db546e484c3e90a923b24b4c5c5ff916f32ecb5d49a9f368c872274ff77e66bfd1624b2e30496f1345f91a75106d7b55a757ded40455e8276866e9c
 Description: debug symbols for refs-fuse
-Build-Ids: a3d2aa38706de769dd99646c35f71947ed56ac85
+Build-Ids: 5ba1888ea3df787977f75d10562f885333b6c7ef
 
 Package: refs-fuse-default
 Architecture: hppa
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Priority: optional
 Section: otherosfs
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 15
-Depends: refs-fuse (= 2026.10.23-1)
-Filename: pool-trixie/refs-fuse-default_2026.10.23-1_hppa.deb
-Size: 2680
-MD5sum: dbc4585702cd3c68ddb626f035a1c226
-SHA1: 398321e3603d8d70b73241c2f62169aad730582a
-SHA256: b9776194bd95d90054558c1fa1d7ff737b8a11f58e53bb94774090a7c59736af
-SHA512: 6046d3e528f9b7c15ceb88b9f0609e68f59a8496079bad6879127159e63442d9a0614f323bce17f4355093eb00fd60fb5930a332b9e63c8347456280bd26cac8
-Homepage: https://github.com/unsound/refsprogs
+Depends: refs-fuse (= 2026.12.27-1)
+Filename: pool-trixie/refs-fuse-default_2026.12.27-1_hppa.deb
+Size: 2704
+MD5sum: 801e8d97950644ee38f179698e592ee6
+SHA1: 7b7f42e00c57d09b98e7a8340c7ddb51131f5062
+SHA256: 6f1282b08621a23ac9d36395505a23198612944afcb2bf2ab22808de94aa3a57
+SHA512: 22a39f9bdfd8717da4535dd1a2d806f09aeed2a7053149ba914c1835baa305939d4bb49e7d4c9898e2649bcbfeb6a619c9294ab27b4434a08e2e49e3652dc47f
+Homepage: https://github.com/unsound/openrefs
 Description: Read-only ReFS FUSE driver (default handler for refs volumes),
  This package installs symlinks to make refs-fuse the default handler for refs
  volumes.
 
 Package: refs-fuse
 Architecture: hppa
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Priority: optional
 Section: otherosfs
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 54
-Depends: libc6 (>= 2.34), libfuse3-4 (>= 3.17.2), librefs18 (= 2026.10.23-1), fuse3
-Filename: pool-trixie/refs-fuse_2026.10.23-1_hppa.deb
-Size: 14840
-MD5sum: aff78359c9f816ce452e571d2f9de0e0
-SHA1: 05f05079a8bf3b0a1ee99694dc48eee53b79c916
-SHA256: 9989c21d5aa78cda7ff3c5b14ea919ab20b5f911d0814f18abbf9f0086e3c637
-SHA512: 9a5cd3a3090f1713131101b5d558f89a1b96b6d89c9bf2e956f5aa24ac348e611d67e5f6436b600cc02e485bf539d694ca881c94f331406ce7ce41d0a98153c1
-Homepage: https://github.com/unsound/refsprogs
+Depends: libc6 (>= 2.34), libfuse3-4 (>= 3.17.2), librefs19 (= 2026.12.27-1), fuse3
+Filename: pool-trixie/refs-fuse_2026.12.27-1_hppa.deb
+Size: 14928
+MD5sum: 9bb70fd3e7532647aca729abaed27c4e
+SHA1: 79bb2a290024ea805c47ee03580ed88597196dc2
+SHA256: be55ee6fb9bd6ee2ae10b397d051a9a00f1cee2352f7c4a324b0a5fe36eb997a
+SHA512: 582de8b291479bc3a7d4f1cfd7fbe445fdfec0f16c0ae7a69fc5e5c0f4e597dd8710f5befe220ec087bb6f6fc93c1d50be1c940d2d8c1299558fe7712639d697
+Homepage: https://github.com/unsound/openrefs
 Description: Read-only ReFS FUSE driver,
  refs-fuse uses FUSE (Filesystem in Userspace) to provide support for the ReFS
  filesystem used by recent versions of Microsoft Windows.
 
 Package: refsprogs-dbgsym
 Architecture: hppa
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Auto-Built-Package: debug-symbols
 Priority: optional
 Section: debug
-Source: refsprogs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 228
-Depends: refsprogs (= 2026.10.23-1)
-Filename: pool-trixie/refsprogs-dbgsym_2026.10.23-1_hppa.deb
-Size: 108908
-MD5sum: 4d11002140bf2d8c3bddf4c93b8a8abc
-SHA1: 17a60d16ce885eb963f0bfde3c8d1fde7a88b5e7
-SHA256: db77ea8d34d44131a292917fb0be5e3deb1ecd5177f6b8975f79bfbac04d912c
-SHA512: 2308921b55a3897a9c6b2a19be628d4c47afe7590a0b97f3fb4fc1d80530711c3b141827023aeb618ea2691a94fdf42363d47a8e9c591922da5a361ee82102ef
+Depends: refsprogs (= 2026.12.27-1)
+Filename: pool-trixie/refsprogs-dbgsym_2026.12.27-1_hppa.deb
+Size: 109044
+MD5sum: fa0f5119683e820c2881aec90122e79f
+SHA1: 213bd31e39af62de7051e45fa574162a8af1da0d
+SHA256: 45445551192a0c3d21bedf20e091716f3299f5954d5df0cae996d1fdfe4b6ee6
+SHA512: 2b0a2ce52b23d32a98c542d863f58244058c88c20b791a92ef4084819dc0c5f622d8d64cfe658e05f7bdaa8a79f7e018c833340bcebeec0f044fed6bbd59af16
 Description: debug symbols for refsprogs
-Build-Ids: 0841f29ad82579e03b8df044b98b827990ee9631 15a3b22b5d315f5517d8b642330bb50e7b86645a 6d6a153303387caab2ce39c5927ecf2bcf5b257e b3e30385e1d855ec31e794e7f48297efe40fdc09 c6ac2caeec9090d9ac6e3b36cb6876ab1a5c1c9f d00b06fb6c39b33121b3686451ef348ef91eff76
+Build-Ids: 097320f00ac78a248e0d33048aeef1daad52fe1a 3027dac1e8598e550cff7c07c9f9f35188da6efe 387a75a7cc75927b80b29c98b3d7f0a1508cf0bf a0fad74b7d25b0a66af27efb626d888a53430151 a3d174dd8e9ddf0cf862830c553cd259a87765d6 c38f585978b9b895ab9c62f91f6b124a91c63a41
 
 Package: refsprogs
 Architecture: hppa
-Version: 2026.10.23-1
+Version: 2026.12.27-1
 Priority: optional
 Section: otherosfs
+Source: openrefs
 Maintainer: Erik Larsson <catacombae@gmail.com>
 Installed-Size: 124
-Depends: libc6 (>= 2.38), librefs18 (= 2026.10.23-1)
-Filename: pool-trixie/refsprogs_2026.10.23-1_hppa.deb
-Size: 37452
-MD5sum: 9d1a346cfdf17c517caf3ee12424bad2
-SHA1: 97ec3872b8d55153f5c56360a177f9997f1b4fbc
-SHA256: cda93e08af4786b0f3ab4dc5474960fa9c88d37b5ad1a08265bd69fe2bd7732c
-SHA512: e9c63e13fc6cb62734e97e661af10ddc7e7609f996538cca90fa2779415e196a0ce7aa2495367146da319210ed2069ce6e24b9678fe4e5af882b6165cb050fdb
-Homepage: https://github.com/unsound/refsprogs
+Depends: libc6 (>= 2.38), librefs19 (= 2026.12.27-1)
+Filename: pool-trixie/refsprogs_2026.12.27-1_hppa.deb
+Size: 37484
+MD5sum: f7b3d162073970372fa5a09c1491c535
+SHA1: c197ca06e151d3185673f3188f3fc91bd9f92331
+SHA256: cdff2674bbaf8d6896cccbdd5333d3626164a0fdf7ec0e750ec6404445edb59b
+SHA512: ae5f1e9fb0dc8f65b0731263e778c7e62d06c89c76b7b7b2f55530810563679e236d8b054dcea8b55ea77e52051c77682df43b40012b05043d1280d1b98d2138
+Homepage: https://github.com/unsound/openrefs
 Description: Read-only ReFS progs,
- refsprogs includes 'refls', 'refcat', useful for listing and retrieving data
+ refsprogs includes 'refsls', 'refscat', useful for listing and retrieving data
  from ReFS volumes, 'refsimage' for capturing an image of the ReFS filesystem
  and 'redb' / 'refsinfo' which allows access to the metadata of the filesystem
  for debugging and development.

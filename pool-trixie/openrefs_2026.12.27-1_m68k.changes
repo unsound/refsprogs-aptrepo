@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: m68k all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ f402a9a8218dde927467ec56c0533e7a8093fe24 101596 librefs-dev_2026.12.27-1_m68k.deb
+ 3e9e69abf3511067c0d8af7d38f6d95b5d006336 310796 librefs19-dbgsym_2026.12.27-1_m68k.deb
+ 6bf6ccbc43d0b897730d99b2b8e08efacbf04783 81308 librefs19_2026.12.27-1_m68k.deb
+ cba1617a2830f0ac05507b0752e6564aa7a44bfc 7504 openrefs_2026.12.27-1_m68k.buildinfo
+ 9bdfbd903f31ef5d6a200e0b026f0b5da7adc461 122200 refs-dkms_2026.12.27-1_all.deb
+ 8884f161359d77ba5604e37959c88a62950f54b9 37172 refs-fuse-dbgsym_2026.12.27-1_m68k.deb
+ fef48cbf5edf12add8175d2ccb4a847dbfc6d786 2704 refs-fuse-default_2026.12.27-1_m68k.deb
+ 2e3f96d12518693f0e8ba765c2e25446c373bc5e 14272 refs-fuse_2026.12.27-1_m68k.deb
+ 5ec25946065dae50307f5ade20602ce0edb0b55b 110392 refsprogs-dbgsym_2026.12.27-1_m68k.deb
+ bfe5c4f9fc9221dedae955b52c9138fe3f7ce7ba 86216 refsprogs-udeb_2026.12.27-1_m68k.udeb
+ 0e223f1f67807ca8e069a63443ffc6ac16bd0e8e 32404 refsprogs_2026.12.27-1_m68k.deb
+Checksums-Sha256:
+ 18c71f80e0214b80d74c3f5cd72d2477a3e88b8682ed268646d76e0a9968053f 101596 librefs-dev_2026.12.27-1_m68k.deb
+ b9f182be9c3bdf355eef558ab3ff70bd7c486e02370a5f74bc49b8d5d9f66049 310796 librefs19-dbgsym_2026.12.27-1_m68k.deb
+ d86c49c7e390481b462bcc9c8a91da7bc58b8509b0dbe4ec2563485c87a48d2f 81308 librefs19_2026.12.27-1_m68k.deb
+ d4997220cef5455450a325b8680f58c438f6847c5b89b64c3ba6cda6e8ddcca8 7504 openrefs_2026.12.27-1_m68k.buildinfo
+ 589a776c35894dbe25ec7a232f9d0fccb1ba5561ac01acb5309bc2831c74a749 122200 refs-dkms_2026.12.27-1_all.deb
+ 0e7cf0974839e48ed2babaf639813bf9f2e4a35a9efa0c05511a3ed517a4987a 37172 refs-fuse-dbgsym_2026.12.27-1_m68k.deb
+ cc275831071f050bac4c5741eaf3a9ec30de32608f692b35fb37594a3c9ae96b 2704 refs-fuse-default_2026.12.27-1_m68k.deb
+ 13f2f0007a816157f5c6bc7ceee18c593345850eed6417d7838c4d5ebee0aa1c 14272 refs-fuse_2026.12.27-1_m68k.deb
+ c7706bae0b301a49af1fe0706cd9b84874bc93b69a565e2c5accbb97132df507 110392 refsprogs-dbgsym_2026.12.27-1_m68k.deb
+ fe73965a6cdaaf87a17b53778c97ec5b2bf2a6630dee3c3d2c6c473e01ce993f 86216 refsprogs-udeb_2026.12.27-1_m68k.udeb
+ 768379b541b900d980904fb17f1a45d77a28b2503b9c7714b607b681251cd76f 32404 refsprogs_2026.12.27-1_m68k.deb
+Files:
+ 9d0791e9d1c5738ce2e8e36a5c9b6f9d 101596 libdevel optional librefs-dev_2026.12.27-1_m68k.deb
+ 6b83aff5ba57763f34a3c397aa3cede0 310796 debug optional librefs19-dbgsym_2026.12.27-1_m68k.deb
+ 107d06bf96367d43fba21e33a9394af1 81308 libs optional librefs19_2026.12.27-1_m68k.deb
+ e8f5b5c7a6b387d299001dae93e7ac69 7504 otherosfs optional openrefs_2026.12.27-1_m68k.buildinfo
+ 4ce6c5bd8035270a09e49506bc71b104 122200 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ e923e6b5a809e4e472ef98d197abac26 37172 debug optional refs-fuse-dbgsym_2026.12.27-1_m68k.deb
+ 9c24ed26fcd43d8fb1a50109ac17a4da 2704 otherosfs optional refs-fuse-default_2026.12.27-1_m68k.deb
+ f8d2f903c72ec66cdfa35fc023503c3b 14272 otherosfs optional refs-fuse_2026.12.27-1_m68k.deb
+ 936076709097d18f7a189dabc15a3b0a 110392 debug optional refsprogs-dbgsym_2026.12.27-1_m68k.deb
+ c6ce775ec54a65e334edce753ec0e2d2 86216 debian-installer optional refsprogs-udeb_2026.12.27-1_m68k.udeb
+ 771d0a5e73806bd16942cef65b92c212 32404 otherosfs optional refsprogs_2026.12.27-1_m68k.deb

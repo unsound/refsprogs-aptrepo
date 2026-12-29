@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: alpha all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ d63396eec4fe6a55025b71884424f305da1d9fe3 118196 librefs-dev_2026.12.27-1_alpha.deb
+ 1befe52ebe9c87b4005dec4834e8519d56ee5c21 349392 librefs19-dbgsym_2026.12.27-1_alpha.deb
+ ef205f7cf0790221dd3dd76193446f29752daccc 87036 librefs19_2026.12.27-1_alpha.deb
+ e00d6869052f349ce9ce1d9470ebf2690d42ff7f 7170 openrefs_2026.12.27-1_alpha.buildinfo
+ bfd107a64dc7abb771456231b88bee62e7d078a7 122168 refs-dkms_2026.12.27-1_all.deb
+ cd828965b75178d65ca53aa88715953e7bc38803 39596 refs-fuse-dbgsym_2026.12.27-1_alpha.deb
+ 3a71bf1db9a41ca954f85f1b0f59d8cfc326074e 2704 refs-fuse-default_2026.12.27-1_alpha.deb
+ ae5f53eb2325166f1f38b5d7560d8735be537464 14840 refs-fuse_2026.12.27-1_alpha.deb
+ 0dbe9239cf73ffe7f2d160662be533948039df32 112920 refsprogs-dbgsym_2026.12.27-1_alpha.deb
+ 65094a383af447a48b0c85cc02bf315596fbd53a 92268 refsprogs-udeb_2026.12.27-1_alpha.udeb
+ 4f130a4ef70b3767eb2137aad3a4c1461c53ef12 33452 refsprogs_2026.12.27-1_alpha.deb
+Checksums-Sha256:
+ b8c9c7b26efbacd92f41d1dd3fe4f626bb3a307d3e632013ca4a269b129f2a5f 118196 librefs-dev_2026.12.27-1_alpha.deb
+ 20f32e5f3fcb854c9b4616bff6ec9232f1db18234e3b764185b54dd8732d0c88 349392 librefs19-dbgsym_2026.12.27-1_alpha.deb
+ 8be5b52d77498a14835a7f2d9a3e51d33bbb33b8e69588b81199ffb5ba219860 87036 librefs19_2026.12.27-1_alpha.deb
+ c3d71d847372a2fd4991bb6f8fcb242bf294e950d4eaa43fcfdbb81aa85f4947 7170 openrefs_2026.12.27-1_alpha.buildinfo
+ 78a55f71cc46b0019aeb3461b48070ebb96db8aa43cfe1b7d816144dc3c579b4 122168 refs-dkms_2026.12.27-1_all.deb
+ c903567fd5bd18b767234e3270e7948832e01cd7254bd15131d2ca2caae9e1b9 39596 refs-fuse-dbgsym_2026.12.27-1_alpha.deb
+ 2b6fd5c87839e4fb2b0ce6f25af2340ae15e4b83827bc44cc4c645ab38f8bcd1 2704 refs-fuse-default_2026.12.27-1_alpha.deb
+ 5509c3939b9ba219a250649f94d973b1dc614dbfdd45ed4902e9fc40e13da0a1 14840 refs-fuse_2026.12.27-1_alpha.deb
+ 473a22609d9dc367da7ac8e135def89294cd79bcf41863e6d6d584305e970f95 112920 refsprogs-dbgsym_2026.12.27-1_alpha.deb
+ dd9db548ebe6a9cf7467d788b60864bc43f451fdd98e7b5d24a2145049f966c4 92268 refsprogs-udeb_2026.12.27-1_alpha.udeb
+ edd9e35a7454039af3172454d5b97688fd076fb5838978c2a952410ab605459d 33452 refsprogs_2026.12.27-1_alpha.deb
+Files:
+ 516be532d0cb81eff5dfde6aa0b559ee 118196 libdevel optional librefs-dev_2026.12.27-1_alpha.deb
+ 29cc329bcaed68132095209d0b296687 349392 debug optional librefs19-dbgsym_2026.12.27-1_alpha.deb
+ 37042cb1e26015584f6aec58d0132184 87036 libs optional librefs19_2026.12.27-1_alpha.deb
+ 4769e53445652cedc76131443f330a50 7170 otherosfs optional openrefs_2026.12.27-1_alpha.buildinfo
+ 67be0256c86822e40d5bc1cdbaca2568 122168 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ efa0683a0be0d37c8674aa3df9cbcd33 39596 debug optional refs-fuse-dbgsym_2026.12.27-1_alpha.deb
+ 7a3cc8f5dac82f408a9775ea791279c6 2704 otherosfs optional refs-fuse-default_2026.12.27-1_alpha.deb
+ 22f3d781c2ef9b2a2af4a602a634a5d2 14840 otherosfs optional refs-fuse_2026.12.27-1_alpha.deb
+ f3f64d0a1b7d319a48ae4b9bc5717383 112920 debug optional refsprogs-dbgsym_2026.12.27-1_alpha.deb
+ ea5d5ce3931d7d919dc214a3b270ffa6 92268 debian-installer optional refsprogs-udeb_2026.12.27-1_alpha.udeb
+ 41ecf9d6dbe764629f80fd8d0e7271f0 33452 otherosfs optional refsprogs_2026.12.27-1_alpha.deb

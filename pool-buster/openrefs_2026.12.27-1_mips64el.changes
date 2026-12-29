@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: mips64el all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ 98a4803ba12dc54db5eb865c9d70503f40d7b276 98408 librefs-dev_2026.12.27-1_mips64el.deb
+ 5f1573f77cc7db81cef4eac3767a654f4662d28f 323108 librefs19-dbgsym_2026.12.27-1_mips64el.deb
+ bd366e420a82457c1039784c2cfd0addab7740fd 67184 librefs19_2026.12.27-1_mips64el.deb
+ 882a8856057282662aa6664b4417aa8b33cbf5b8 7457 openrefs_2026.12.27-1_mips64el.buildinfo
+ 0198de2f695be024ca71c5661ebc1c8f40214943 122240 refs-dkms_2026.12.27-1_all.deb
+ 2611dc7a5e59f8fb02d259c14a622f2fab47b55f 42292 refs-fuse-dbgsym_2026.12.27-1_mips64el.deb
+ 75b8f4358ebb424a7ccdefd63cb8f918a7a25056 2708 refs-fuse-default_2026.12.27-1_mips64el.deb
+ 131e665bd9f81f56a4255531c4ba22d1ea057136 14876 refs-fuse_2026.12.27-1_mips64el.deb
+ f53083fd467f441e07dbaa7baf3c41ee52a96cf6 119708 refsprogs-dbgsym_2026.12.27-1_mips64el.deb
+ 789005f62cae4d17b406c2cae5f90594f317499a 72104 refsprogs-udeb_2026.12.27-1_mips64el.udeb
+ cba94cd59c62b539996bee6012b1aba1ab67df3b 31540 refsprogs_2026.12.27-1_mips64el.deb
+Checksums-Sha256:
+ 16e338966f47078f9d3e7f40cac6f05ee3a40010e383b21a06bc3bd5e9d32407 98408 librefs-dev_2026.12.27-1_mips64el.deb
+ b46e8c6f7503faa7b309352c41e865e9d712430f18c399fd50eb806e2ee3157a 323108 librefs19-dbgsym_2026.12.27-1_mips64el.deb
+ 674184f5ca0682e1050acef02cdb77f29c1e7e1b4ab39a0ed9181c3a0411c24e 67184 librefs19_2026.12.27-1_mips64el.deb
+ 0376905782d58686d446ec76d97a561063a2339df498c6d5e3c2a7a3b5b29c81 7457 openrefs_2026.12.27-1_mips64el.buildinfo
+ f2342b694b9d2addda54c5f4757a54ba601e56b468806e9aa6db8825c93bea6b 122240 refs-dkms_2026.12.27-1_all.deb
+ f041905e29cb739bab639cd4d89f8a47708b87fe307ff54f8f9a4dd5d979cd67 42292 refs-fuse-dbgsym_2026.12.27-1_mips64el.deb
+ 8b64be89f735d6a997560370a5af363d177b1ca252ddd60fc72c7f3c61643fe1 2708 refs-fuse-default_2026.12.27-1_mips64el.deb
+ 497c05197e8f5adef30dce068b158d7d5e208e7cc64960e7925908e1d129cea1 14876 refs-fuse_2026.12.27-1_mips64el.deb
+ 9cb2d9ae74a9edb351d0af54252599a19189d240820bf408159563d25ae978a6 119708 refsprogs-dbgsym_2026.12.27-1_mips64el.deb
+ d3252340a77f3ec6ca1ef4d9edd24db52fd035c95bae94381c3a6cf3d113ee13 72104 refsprogs-udeb_2026.12.27-1_mips64el.udeb
+ 71b342c2008db48902cd6785ffb828810759e67d0217d7317028ba3ac64bc0cc 31540 refsprogs_2026.12.27-1_mips64el.deb
+Files:
+ 1a496709f061b1fde460456819a870e2 98408 libdevel optional librefs-dev_2026.12.27-1_mips64el.deb
+ 2489f4ad8d96a596cf969b56118767e2 323108 debug optional librefs19-dbgsym_2026.12.27-1_mips64el.deb
+ fbd5c958f211f76a4e946a63b8c2ff9c 67184 libs optional librefs19_2026.12.27-1_mips64el.deb
+ f56e540cd4964f85e5b1ce88e2792ef7 7457 otherosfs optional openrefs_2026.12.27-1_mips64el.buildinfo
+ 6127fc221cb76f2e60946e3a1e51285b 122240 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ 48919606f189ff41cab3534ba7384875 42292 debug optional refs-fuse-dbgsym_2026.12.27-1_mips64el.deb
+ f7bc04db41c0658d770623b5ede54c7f 2708 otherosfs optional refs-fuse-default_2026.12.27-1_mips64el.deb
+ 78b0162420f54ae1ccb48695b5dabc2d 14876 otherosfs optional refs-fuse_2026.12.27-1_mips64el.deb
+ 34b7168f1aa085b5f71b46889b7820b8 119708 debug optional refsprogs-dbgsym_2026.12.27-1_mips64el.deb
+ 7fe07af6520438304e90885ed441a022 72104 debian-installer optional refsprogs-udeb_2026.12.27-1_mips64el.udeb
+ 620c942810c6a2007f426b388f6cb606 31540 otherosfs optional refsprogs_2026.12.27-1_mips64el.deb

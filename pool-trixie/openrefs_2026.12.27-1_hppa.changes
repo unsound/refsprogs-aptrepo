@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: hppa all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ 0fab0cb5807fe707bc2ee5728fbf082cd98a4c4b 124904 librefs-dev_2026.12.27-1_hppa.deb
+ 4ef84a8777f67fec80c6e4a7cea0bcc0ea5fb1bb 323240 librefs19-dbgsym_2026.12.27-1_hppa.deb
+ 23766b9bad15f5de0dab22e86c8ddd52d5eeaa11 105004 librefs19_2026.12.27-1_hppa.deb
+ c9515cbc98cfe5c1752c23061d94886892840b7c 7510 openrefs_2026.12.27-1_hppa.buildinfo
+ 9bdfbd903f31ef5d6a200e0b026f0b5da7adc461 122200 refs-dkms_2026.12.27-1_all.deb
+ 16979b65bf9210b6492859b3dd34d8ba8047a2f0 38108 refs-fuse-dbgsym_2026.12.27-1_hppa.deb
+ 7b7f42e00c57d09b98e7a8340c7ddb51131f5062 2704 refs-fuse-default_2026.12.27-1_hppa.deb
+ 79bb2a290024ea805c47ee03580ed88597196dc2 14928 refs-fuse_2026.12.27-1_hppa.deb
+ 213bd31e39af62de7051e45fa574162a8af1da0d 109044 refsprogs-dbgsym_2026.12.27-1_hppa.deb
+ 23e118a26dad033f04aa7263782bf82defe7bd88 110112 refsprogs-udeb_2026.12.27-1_hppa.udeb
+ c197ca06e151d3185673f3188f3fc91bd9f92331 37484 refsprogs_2026.12.27-1_hppa.deb
+Checksums-Sha256:
+ 2e72b0324bbaf0c64ae06b3da391022f5efcea50eff61d00b20b0ba5d3658480 124904 librefs-dev_2026.12.27-1_hppa.deb
+ 655988eaf16bba61deefb28f7f929f972a2df592b1dab5ebf1c0b8ab1a562a77 323240 librefs19-dbgsym_2026.12.27-1_hppa.deb
+ 8de214b1691c518ea60c10b767b6391fd40896f08dfb2db8ef569065118a244a 105004 librefs19_2026.12.27-1_hppa.deb
+ b58f04c21f36eeee155473bc8242bfde7c23af43f2b498d717c36c63e173c139 7510 openrefs_2026.12.27-1_hppa.buildinfo
+ 589a776c35894dbe25ec7a232f9d0fccb1ba5561ac01acb5309bc2831c74a749 122200 refs-dkms_2026.12.27-1_all.deb
+ 0ad502827423ecea390afa31a1ba2ca45bd9597cd9eb0251d74d62546587cd7f 38108 refs-fuse-dbgsym_2026.12.27-1_hppa.deb
+ 6f1282b08621a23ac9d36395505a23198612944afcb2bf2ab22808de94aa3a57 2704 refs-fuse-default_2026.12.27-1_hppa.deb
+ be55ee6fb9bd6ee2ae10b397d051a9a00f1cee2352f7c4a324b0a5fe36eb997a 14928 refs-fuse_2026.12.27-1_hppa.deb
+ 45445551192a0c3d21bedf20e091716f3299f5954d5df0cae996d1fdfe4b6ee6 109044 refsprogs-dbgsym_2026.12.27-1_hppa.deb
+ c632e6b21b3ce9ac9a177094976db502b6253cf1f2c7d9f6b896260e236431a0 110112 refsprogs-udeb_2026.12.27-1_hppa.udeb
+ cdff2674bbaf8d6896cccbdd5333d3626164a0fdf7ec0e750ec6404445edb59b 37484 refsprogs_2026.12.27-1_hppa.deb
+Files:
+ d21dd8d669d2db6285d340b4458e0e32 124904 libdevel optional librefs-dev_2026.12.27-1_hppa.deb
+ 2ed747c57c16682cc08d160d5f1dd21a 323240 debug optional librefs19-dbgsym_2026.12.27-1_hppa.deb
+ 2efd255281b01e5c8ee3b2ba61be48c2 105004 libs optional librefs19_2026.12.27-1_hppa.deb
+ 7da1b53593359fcab6f8b4d478b12292 7510 otherosfs optional openrefs_2026.12.27-1_hppa.buildinfo
+ 4ce6c5bd8035270a09e49506bc71b104 122200 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ d959dd19e3f64a879a0454d6346d1e0c 38108 debug optional refs-fuse-dbgsym_2026.12.27-1_hppa.deb
+ 801e8d97950644ee38f179698e592ee6 2704 otherosfs optional refs-fuse-default_2026.12.27-1_hppa.deb
+ 9bb70fd3e7532647aca729abaed27c4e 14928 otherosfs optional refs-fuse_2026.12.27-1_hppa.deb
+ fa0f5119683e820c2881aec90122e79f 109044 debug optional refsprogs-dbgsym_2026.12.27-1_hppa.deb
+ d6d23de84aa872637112d30c9f4ca520 110112 debian-installer optional refsprogs-udeb_2026.12.27-1_hppa.udeb
+ f7b3d162073970372fa5a09c1491c535 37484 otherosfs optional refsprogs_2026.12.27-1_hppa.deb

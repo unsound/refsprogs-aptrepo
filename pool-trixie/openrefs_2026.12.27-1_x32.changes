@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: x32 all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ 6c4950c6533d4eccba8cec42c25cabf281af1dea 123972 librefs-dev_2026.12.27-1_x32.deb
+ 478b1bcca04a4737f57d5e14109aa3cb21a6fe4d 381212 librefs19-dbgsym_2026.12.27-1_x32.deb
+ 225aa9a3131453e7f7bec4a013f5997209dd5553 103460 librefs19_2026.12.27-1_x32.deb
+ b217639ac654c26f5fc115a4924a69d06e0fdae9 7430 openrefs_2026.12.27-1_x32.buildinfo
+ 9bdfbd903f31ef5d6a200e0b026f0b5da7adc461 122200 refs-dkms_2026.12.27-1_all.deb
+ 52911ef051c2484fc94f4de9ab458c7cb0d0a647 39448 refs-fuse-dbgsym_2026.12.27-1_x32.deb
+ e1847678a535b7dec1d9a22fd5a40b82c8229cd8 2704 refs-fuse-default_2026.12.27-1_x32.deb
+ 77a44157e1a22e3e32ffca22af8e43a3ac6918c0 15672 refs-fuse_2026.12.27-1_x32.deb
+ 324aceba92d0cb607bdbd98b8ff1e189fda68b76 111360 refsprogs-dbgsym_2026.12.27-1_x32.deb
+ bc9ab3236ca68533edc71f7ea8fde33097b07ba5 109480 refsprogs-udeb_2026.12.27-1_x32.udeb
+ 5b83c6ab821e692dacf358551fe7db5acece76da 34556 refsprogs_2026.12.27-1_x32.deb
+Checksums-Sha256:
+ 496f1a99309d0f8c5d375632c149e3832ccb6e672f96c1f1e2c3a0f92f0c97bc 123972 librefs-dev_2026.12.27-1_x32.deb
+ 3bc1016107645e87c112adbc7fb53b635a52d2bf74383e84e2332cc71f502d06 381212 librefs19-dbgsym_2026.12.27-1_x32.deb
+ 863771c71129d27061c42f2bab15575bca67fbf66f47474aa05e2d83a07cb2cb 103460 librefs19_2026.12.27-1_x32.deb
+ 3651d901de0589eab51761b19401deb8c5aadbe490b5680afc1977704a90773e 7430 openrefs_2026.12.27-1_x32.buildinfo
+ 589a776c35894dbe25ec7a232f9d0fccb1ba5561ac01acb5309bc2831c74a749 122200 refs-dkms_2026.12.27-1_all.deb
+ 0c4664153d9a38327555d935a660d9c392d3bd464683b1769af2ca4276d2d3e9 39448 refs-fuse-dbgsym_2026.12.27-1_x32.deb
+ 717e2c99bd0b2bfb34ef1ff0e3840658a5e1bea78c3971aecac1ca379ac2d07c 2704 refs-fuse-default_2026.12.27-1_x32.deb
+ 18387af8175245ccb3c2e227862a06a5dfa3b71cb0a2d5c1b2fcb39fad443ae0 15672 refs-fuse_2026.12.27-1_x32.deb
+ 5043601f3ace4d8087309327e963be2390a338e8e1c7d4f66d7a30c393710b42 111360 refsprogs-dbgsym_2026.12.27-1_x32.deb
+ 54c9ad2665214cd74b30510360da9b71365718617b69ba6656d45b5777fcc98a 109480 refsprogs-udeb_2026.12.27-1_x32.udeb
+ c350acc569756be5b2c6b64298bfbed74f096a65cedbcee24fdb8a0e13af8ff4 34556 refsprogs_2026.12.27-1_x32.deb
+Files:
+ 79666d78cabfd209f5213d420ccadc7f 123972 libdevel optional librefs-dev_2026.12.27-1_x32.deb
+ fd3f419db28367e03293c299d2db916d 381212 debug optional librefs19-dbgsym_2026.12.27-1_x32.deb
+ 13b5b69258c1a81007bf415f73ed6322 103460 libs optional librefs19_2026.12.27-1_x32.deb
+ b528e42af2c3e6487a7592294f0df635 7430 otherosfs optional openrefs_2026.12.27-1_x32.buildinfo
+ 4ce6c5bd8035270a09e49506bc71b104 122200 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ f7bef29ee2b44d8feedf5011fb010a4d 39448 debug optional refs-fuse-dbgsym_2026.12.27-1_x32.deb
+ 7803a5ec7329d4cdee94b5cc17c398c7 2704 otherosfs optional refs-fuse-default_2026.12.27-1_x32.deb
+ 31d8b68743151cdaacf1ceb8a2d59c63 15672 otherosfs optional refs-fuse_2026.12.27-1_x32.deb
+ ade803cfbcf751d095fca36f292b9732 111360 debug optional refsprogs-dbgsym_2026.12.27-1_x32.deb
+ d0a9847618502955c6811a370608a7f5 109480 debian-installer optional refsprogs-udeb_2026.12.27-1_x32.udeb
+ 8f093f2936e5955fe1ef0f447235088d 34556 otherosfs optional refsprogs_2026.12.27-1_x32.deb

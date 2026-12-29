@@ -1,0 +1,58 @@
+Format: 1.8
+Date: Mon, 28 Dec 2026 15:25:05 +0200
+Source: openrefs
+Binary: librefs-dev librefs19 librefs19-dbgsym refs-dkms refs-fuse refs-fuse-dbgsym refs-fuse-default refsprogs refsprogs-dbgsym refsprogs-udeb
+Architecture: s390x all
+Version: 2026.12.27-1
+Distribution: main
+Urgency: medium
+Maintainer: Erik Larsson <catacombae@gmail.com>
+Changed-By: Erik Larsson <catacombae@gmail.com>
+Description:
+ librefs-dev - read-only ReFS library (development)
+ librefs19  - read-only ReFS library
+ refs-dkms  - ReFS filesystem kernel modules for Linux
+ refs-fuse  - Read-only ReFS FUSE driver,
+ refs-fuse-default - Read-only ReFS FUSE driver (default handler for refs volumes),
+ refsprogs  - Read-only ReFS progs,
+ refsprogs-udeb - Read-only ReFS FUSE driver and progs, (udeb)
+Changes:
+ openrefs (2026.12.27-1) main; urgency=medium
+ .
+   * New upstream release.
+Checksums-Sha1:
+ 2aef8687ffe408631d74734f3b8fc4589b769907 90052 librefs-dev_2026.12.27-1_s390x.deb
+ 58030076813fe9a25a62dd129085226767db4142 318792 librefs19-dbgsym_2026.12.27-1_s390x.deb
+ b9a9e6467090cd01c48ead74ba7423d659fb9f13 68452 librefs19_2026.12.27-1_s390x.deb
+ ad5b2f5d3d62e9708fd6411945ac74c49f75c27d 7373 openrefs_2026.12.27-1_s390x.buildinfo
+ 0198de2f695be024ca71c5661ebc1c8f40214943 122240 refs-dkms_2026.12.27-1_all.deb
+ 8f32a0f548d8b243db558bf239deab5aab1dd66e 41160 refs-fuse-dbgsym_2026.12.27-1_s390x.deb
+ 4374fa2386fb31c9631b976041beb549df0674d3 2704 refs-fuse-default_2026.12.27-1_s390x.deb
+ 9f8f327cf94a7b16696529b991117fe8b2b5abff 14876 refs-fuse_2026.12.27-1_s390x.deb
+ b29cf480dc529434fe92f6cdf712a9e3b0660cfb 116920 refsprogs-dbgsym_2026.12.27-1_s390x.deb
+ a6209f750e148f0446217561e9d62b2c59241e86 73640 refsprogs-udeb_2026.12.27-1_s390x.udeb
+ e60ccc5e813c528c131cb566d0555cb398e01e9c 31156 refsprogs_2026.12.27-1_s390x.deb
+Checksums-Sha256:
+ ec9f5e8c6445803ae2d367d8e2b504998d7db3df91364c63db1e1287942ad335 90052 librefs-dev_2026.12.27-1_s390x.deb
+ 0f9a10b099d3331c82b762f0791edd76f3e60a8a035bb5b945d19c82185823bc 318792 librefs19-dbgsym_2026.12.27-1_s390x.deb
+ e00b3739b2e3b6cc9b9ceb6aad8dc44aa8ed249f4beadaa715e9725d27d4e8fb 68452 librefs19_2026.12.27-1_s390x.deb
+ 0f3082bac29e380d5c797f6934ce50bf88e32cffa7fd928de2d07a25c99339ed 7373 openrefs_2026.12.27-1_s390x.buildinfo
+ f2342b694b9d2addda54c5f4757a54ba601e56b468806e9aa6db8825c93bea6b 122240 refs-dkms_2026.12.27-1_all.deb
+ c1e3f709864b1c95495eb573e4168477c096cc2a162ed3550c2f8bc539030dad 41160 refs-fuse-dbgsym_2026.12.27-1_s390x.deb
+ 1c9d9938321b21bf8764ec891c8deb423ba7f18a2c2a9f828c126700d0ec6617 2704 refs-fuse-default_2026.12.27-1_s390x.deb
+ f19be73bae8d9ca52f7b2fed7cc71952d1f0e9d49d9e3111d7f6541fef369726 14876 refs-fuse_2026.12.27-1_s390x.deb
+ d2bb0839e01c60a5c41c9b37e27c06dcd3c5dbd38ea568cc1ce88ca83dcb8d00 116920 refsprogs-dbgsym_2026.12.27-1_s390x.deb
+ e11dae99a82da233478b2bb1878d404718f94f71a7e2527d1f01a7be3ec5742a 73640 refsprogs-udeb_2026.12.27-1_s390x.udeb
+ 80c5d9429c98a7eabf98105fb5b9a3e2cc3216fa25c546ce1017bc293d3345e9 31156 refsprogs_2026.12.27-1_s390x.deb
+Files:
+ 0c7e66042d79fb158b4b96913ed8f455 90052 libdevel optional librefs-dev_2026.12.27-1_s390x.deb
+ 77900cb65c2f244aeedb310cf7c4d48f 318792 debug optional librefs19-dbgsym_2026.12.27-1_s390x.deb
+ 925fd53a3ca0a4d76515d7e35397424f 68452 libs optional librefs19_2026.12.27-1_s390x.deb
+ 1474630fbe763c19c34ce59d0bbf936e 7373 otherosfs optional openrefs_2026.12.27-1_s390x.buildinfo
+ 6127fc221cb76f2e60946e3a1e51285b 122240 otherosfs optional refs-dkms_2026.12.27-1_all.deb
+ 642bfed18e6c023996a6dcca2d27fe54 41160 debug optional refs-fuse-dbgsym_2026.12.27-1_s390x.deb
+ d58ab56d38b3a886b57d80de39201d2e 2704 otherosfs optional refs-fuse-default_2026.12.27-1_s390x.deb
+ e5bcdc6fa78ac586143c04eb2b84344a 14876 otherosfs optional refs-fuse_2026.12.27-1_s390x.deb
+ 858c6737685ff7abd8db44591e5ab716 116920 debug optional refsprogs-dbgsym_2026.12.27-1_s390x.deb
+ 08c0c9c149da09e5f1d61c9cc006efe6 73640 debian-installer optional refsprogs-udeb_2026.12.27-1_s390x.udeb
+ 9b1eabc512be43b123a567c243175bd7 31156 otherosfs optional refsprogs_2026.12.27-1_s390x.deb
